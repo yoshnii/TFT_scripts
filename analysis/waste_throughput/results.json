@@ -1,0 +1,2082 @@
+{
+  "source_commit": "090b4ca57681bb90d4911d3da4468321b0a51a7e",
+  "native_sha256": "8f9572a3073c15e4e08b27c5d2085ea25ffcb080e0d404cd0c2036c4f9c46a14",
+  "baseline_single_column": {
+    "A02": 1,
+    "A03": 383,
+    "A04": 596,
+    "A05": 820,
+    "A06": 457,
+    "A08": 637,
+    "A09": 552,
+    "A10": 9905,
+    "R02": 1424,
+    "R03": 345,
+    "R04": 496,
+    "R05": 885,
+    "R06": 894,
+    "R08": 521,
+    "R09": 300,
+    "R11": 199,
+    "R13": 521,
+    "R14": 300,
+    "R16": 199,
+    "R18": 521,
+    "R19": 808,
+    "B02": 1,
+    "B03": 447,
+    "B04": 599,
+    "B05": 395,
+    "B07": 191,
+    "B08": 9,
+    "B09": 477,
+    "B11": 771,
+    "B12": 426,
+    "B13": 752,
+    "B15": 402,
+    "B16": 306,
+    "C02": 856,
+    "C03": 95,
+    "C04": 304,
+    "C05": 1293,
+    "C06": 1325,
+    "C08": 521,
+    "C09": 379,
+    "C11": 521,
+    "C12": 379,
+    "C14": 521,
+    "C15": 808,
+    "C17": 139,
+    "C18": 808
+  },
+  "replays": [
+    {
+      "overlap": {
+        "saved": 32,
+        "tail": 33,
+        "first_alone": 853,
+        "joint": 1747
+      },
+      "projection": {},
+      "label": "R05",
+      "variant": "base",
+      "timings": [
+        {
+          "id": 2013,
+          "section": "R05",
+          "packets": 64,
+          "volume_ul": 40.0,
+          "old_s": 1038,
+          "new_s": 885,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        },
+        {
+          "id": 51000,
+          "section": "R06",
+          "packets": 64,
+          "volume_ul": 40.0,
+          "old_s": 1043,
+          "new_s": 894,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        }
+      ],
+      "cut_calls": [
+        [
+          16,
+          13000
+        ],
+        [
+          16,
+          17000
+        ],
+        [
+          16,
+          17000
+        ],
+        [
+          16,
+          21000
+        ],
+        [
+          16,
+          23000
+        ],
+        [
+          16,
+          22000
+        ],
+        [
+          16,
+          27000
+        ]
+      ]
+    },
+    {
+      "overlap": {
+        "saved": 0,
+        "tail": 1,
+        "first_alone": 1293,
+        "joint": 2618
+      },
+      "projection": {},
+      "label": "C05",
+      "variant": "base",
+      "timings": [
+        {
+          "id": 4013,
+          "section": "C05",
+          "packets": 64,
+          "volume_ul": 49.28,
+          "old_s": 1341,
+          "new_s": 1293,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        },
+        {
+          "id": 51002,
+          "section": "C06",
+          "packets": 64,
+          "volume_ul": 49.28,
+          "old_s": 1373,
+          "new_s": 1325,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        }
+      ],
+      "cut_calls": [
+        [
+          16,
+          7000
+        ],
+        [
+          16,
+          16000
+        ],
+        [
+          16,
+          16000
+        ],
+        [
+          16,
+          20000
+        ],
+        [
+          16,
+          23000
+        ],
+        [
+          16,
+          22000
+        ],
+        [
+          16,
+          27000
+        ]
+      ]
+    },
+    {
+      "label": "R05",
+      "variant": "cut",
+      "timings": [
+        {
+          "id": 2013,
+          "section": "R05",
+          "packets": 64,
+          "volume_ul": 40.0,
+          "old_s": 1038,
+          "new_s": 861,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        },
+        {
+          "id": 51000,
+          "section": "R06",
+          "packets": 64,
+          "volume_ul": 40.0,
+          "old_s": 1043,
+          "new_s": 870,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        }
+      ],
+      "cut_calls": [
+        [
+          16,
+          13000
+        ],
+        [
+          16,
+          9000
+        ],
+        [
+          16,
+          9000
+        ],
+        [
+          16,
+          13000
+        ],
+        [
+          16,
+          15000
+        ],
+        [
+          16,
+          14000
+        ],
+        [
+          16,
+          19000
+        ]
+      ]
+    },
+    {
+      "label": "C05",
+      "variant": "cut",
+      "timings": [
+        {
+          "id": 4013,
+          "section": "C05",
+          "packets": 64,
+          "volume_ul": 49.28,
+          "old_s": 1341,
+          "new_s": 1269,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        },
+        {
+          "id": 51002,
+          "section": "C06",
+          "packets": 64,
+          "volume_ul": 49.28,
+          "old_s": 1373,
+          "new_s": 1301,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        }
+      ],
+      "cut_calls": [
+        [
+          16,
+          7000
+        ],
+        [
+          16,
+          8000
+        ],
+        [
+          16,
+          8000
+        ],
+        [
+          16,
+          12000
+        ],
+        [
+          16,
+          15000
+        ],
+        [
+          16,
+          14000
+        ],
+        [
+          16,
+          19000
+        ]
+      ]
+    },
+    {
+      "label": "R05",
+      "variant": "gap5",
+      "timings": [
+        {
+          "id": 2013,
+          "section": "R05",
+          "packets": 64,
+          "volume_ul": 40.0,
+          "old_s": 1038,
+          "new_s": 976,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        },
+        {
+          "id": 51000,
+          "section": "R06",
+          "packets": 64,
+          "volume_ul": 40.0,
+          "old_s": 1043,
+          "new_s": 967,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        }
+      ],
+      "cut_calls": [
+        [
+          16,
+          13000
+        ],
+        [
+          16,
+          17000
+        ],
+        [
+          16,
+          17000
+        ],
+        [
+          16,
+          21000
+        ],
+        [
+          16,
+          23000
+        ],
+        [
+          16,
+          22000
+        ],
+        [
+          16,
+          27000
+        ]
+      ]
+    },
+    {
+      "label": "C05",
+      "variant": "gap5",
+      "timings": [
+        {
+          "id": 4013,
+          "section": "C05",
+          "packets": 64,
+          "volume_ul": 49.28,
+          "old_s": 1341,
+          "new_s": 900,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        },
+        {
+          "id": 51002,
+          "section": "C06",
+          "packets": 64,
+          "volume_ul": 49.28,
+          "old_s": 1373,
+          "new_s": 912,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        }
+      ],
+      "cut_calls": [
+        [
+          16,
+          7000
+        ],
+        [
+          16,
+          16000
+        ],
+        [
+          16,
+          16000
+        ],
+        [
+          16,
+          20000
+        ],
+        [
+          16,
+          23000
+        ],
+        [
+          16,
+          22000
+        ],
+        [
+          16,
+          27000
+        ]
+      ]
+    },
+    {
+      "label": "R05",
+      "variant": "gap",
+      "timings": [
+        {
+          "id": 2013,
+          "section": "R05",
+          "packets": 64,
+          "volume_ul": 40.0,
+          "old_s": 1038,
+          "new_s": 915,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        },
+        {
+          "id": 51000,
+          "section": "R06",
+          "packets": 64,
+          "volume_ul": 40.0,
+          "old_s": 1043,
+          "new_s": 909,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        }
+      ],
+      "cut_calls": [
+        [
+          16,
+          13000
+        ],
+        [
+          16,
+          17000
+        ],
+        [
+          16,
+          17000
+        ],
+        [
+          16,
+          21000
+        ],
+        [
+          16,
+          23000
+        ],
+        [
+          16,
+          22000
+        ],
+        [
+          16,
+          27000
+        ]
+      ]
+    },
+    {
+      "label": "C05",
+      "variant": "gap",
+      "timings": [
+        {
+          "id": 4013,
+          "section": "C05",
+          "packets": 64,
+          "volume_ul": 49.28,
+          "old_s": 1341,
+          "new_s": 852,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        },
+        {
+          "id": 51002,
+          "section": "C06",
+          "packets": 64,
+          "volume_ul": 49.28,
+          "old_s": 1373,
+          "new_s": 865,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        }
+      ],
+      "cut_calls": [
+        [
+          16,
+          7000
+        ],
+        [
+          16,
+          16000
+        ],
+        [
+          16,
+          16000
+        ],
+        [
+          16,
+          20000
+        ],
+        [
+          16,
+          23000
+        ],
+        [
+          16,
+          22000
+        ],
+        [
+          16,
+          27000
+        ]
+      ]
+    },
+    {
+      "overlap": {
+        "saved": 32,
+        "tail": 33,
+        "first_alone": 853,
+        "joint": 1747
+      },
+      "projection": {},
+      "label": "R05",
+      "variant": "inside5",
+      "timings": [
+        {
+          "id": 2013,
+          "section": "R05",
+          "packets": 64,
+          "volume_ul": 40.0,
+          "old_s": 1038,
+          "new_s": 885,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        },
+        {
+          "id": 51000,
+          "section": "R06",
+          "packets": 64,
+          "volume_ul": 40.0,
+          "old_s": 1043,
+          "new_s": 894,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        }
+      ],
+      "cut_calls": [
+        [
+          16,
+          13000
+        ],
+        [
+          16,
+          17000
+        ],
+        [
+          16,
+          17000
+        ],
+        [
+          16,
+          21000
+        ],
+        [
+          16,
+          23000
+        ],
+        [
+          16,
+          22000
+        ],
+        [
+          16,
+          27000
+        ]
+      ]
+    },
+    {
+      "overlap": {
+        "saved": 0,
+        "tail": 1,
+        "first_alone": 1292,
+        "joint": 2617
+      },
+      "projection": {},
+      "label": "C05",
+      "variant": "inside5",
+      "timings": [
+        {
+          "id": 4013,
+          "section": "C05",
+          "packets": 64,
+          "volume_ul": 49.28,
+          "old_s": 1341,
+          "new_s": 1292,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        },
+        {
+          "id": 51002,
+          "section": "C06",
+          "packets": 64,
+          "volume_ul": 49.28,
+          "old_s": 1373,
+          "new_s": 1325,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        }
+      ],
+      "cut_calls": [
+        [
+          16,
+          7000
+        ],
+        [
+          16,
+          16000
+        ],
+        [
+          16,
+          16000
+        ],
+        [
+          16,
+          20000
+        ],
+        [
+          16,
+          23000
+        ],
+        [
+          16,
+          22000
+        ],
+        [
+          16,
+          27000
+        ]
+      ]
+    },
+    {
+      "overlap": {
+        "saved": 0,
+        "tail": 1,
+        "first_alone": 1292,
+        "joint": 2617
+      },
+      "projection": {},
+      "label": "C05",
+      "variant": "inside4",
+      "timings": [
+        {
+          "id": 4013,
+          "section": "C05",
+          "packets": 64,
+          "volume_ul": 49.28,
+          "old_s": 1341,
+          "new_s": 1292,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        },
+        {
+          "id": 51002,
+          "section": "C06",
+          "packets": 64,
+          "volume_ul": 49.28,
+          "old_s": 1373,
+          "new_s": 1325,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        }
+      ],
+      "cut_calls": [
+        [
+          16,
+          7000
+        ],
+        [
+          16,
+          16000
+        ],
+        [
+          16,
+          16000
+        ],
+        [
+          16,
+          20000
+        ],
+        [
+          16,
+          23000
+        ],
+        [
+          16,
+          22000
+        ],
+        [
+          16,
+          27000
+        ]
+      ]
+    },
+    {
+      "label": "R05",
+      "variant": "refill",
+      "timings": [
+        {
+          "id": 2013,
+          "section": "R05",
+          "packets": 64,
+          "volume_ul": 40.0,
+          "old_s": 1038,
+          "new_s": 885,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        },
+        {
+          "id": 51000,
+          "section": "R06",
+          "packets": 64,
+          "volume_ul": 40.0,
+          "old_s": 1043,
+          "new_s": 894,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        }
+      ],
+      "cut_calls": [
+        [
+          16,
+          13000
+        ],
+        [
+          16,
+          17000
+        ],
+        [
+          16,
+          17000
+        ],
+        [
+          16,
+          21000
+        ],
+        [
+          16,
+          23000
+        ],
+        [
+          16,
+          22000
+        ],
+        [
+          16,
+          27000
+        ]
+      ]
+    },
+    {
+      "label": "C05",
+      "variant": "refill",
+      "timings": [
+        {
+          "id": 4013,
+          "section": "C05",
+          "packets": 64,
+          "volume_ul": 49.28,
+          "old_s": 1341,
+          "new_s": 1306,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        },
+        {
+          "id": 51002,
+          "section": "C06",
+          "packets": 64,
+          "volume_ul": 49.28,
+          "old_s": 1373,
+          "new_s": 1330,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        }
+      ],
+      "cut_calls": [
+        [
+          16,
+          7000
+        ],
+        [
+          16,
+          16000
+        ],
+        [
+          16,
+          16000
+        ],
+        [
+          16,
+          20000
+        ],
+        [
+          16,
+          23000
+        ],
+        [
+          16,
+          22000
+        ],
+        [
+          16,
+          27000
+        ]
+      ]
+    },
+    {
+      "overlap": {
+        "saved": 40,
+        "tail": 173,
+        "first_alone": 819,
+        "joint": 1705
+      },
+      "projection": {},
+      "label": "R05",
+      "variant": "serial",
+      "timings": [
+        {
+          "id": 2013,
+          "section": "R05",
+          "packets": 64,
+          "volume_ul": 40.0,
+          "old_s": 1038,
+          "new_s": 859,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        },
+        {
+          "id": 51000,
+          "section": "R06",
+          "packets": 64,
+          "volume_ul": 40.0,
+          "old_s": 1043,
+          "new_s": 886,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        }
+      ],
+      "cut_calls": [
+        [
+          16,
+          13000
+        ],
+        [
+          16,
+          17000
+        ],
+        [
+          16,
+          17000
+        ],
+        [
+          16,
+          21000
+        ],
+        [
+          16,
+          23000
+        ],
+        [
+          16,
+          22000
+        ],
+        [
+          16,
+          27000
+        ]
+      ]
+    },
+    {
+      "overlap": {
+        "saved": 0,
+        "tail": 1,
+        "first_alone": 1287,
+        "joint": 2619
+      },
+      "projection": {},
+      "label": "C05",
+      "variant": "serial",
+      "timings": [
+        {
+          "id": 4013,
+          "section": "C05",
+          "packets": 64,
+          "volume_ul": 49.28,
+          "old_s": 1341,
+          "new_s": 1287,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        },
+        {
+          "id": 51002,
+          "section": "C06",
+          "packets": 64,
+          "volume_ul": 49.28,
+          "old_s": 1373,
+          "new_s": 1332,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        }
+      ],
+      "cut_calls": [
+        [
+          16,
+          7000
+        ],
+        [
+          16,
+          16000
+        ],
+        [
+          16,
+          16000
+        ],
+        [
+          16,
+          20000
+        ],
+        [
+          16,
+          23000
+        ],
+        [
+          16,
+          22000
+        ],
+        [
+          16,
+          27000
+        ]
+      ]
+    },
+    {
+      "overlap": {
+        "saved": 32,
+        "tail": 33,
+        "first_alone": 853,
+        "joint": 1747
+      },
+      "projection": {},
+      "label": "R05",
+      "variant": "meter",
+      "timings": [
+        {
+          "id": 2013,
+          "section": "R05",
+          "packets": 64,
+          "volume_ul": 40.0,
+          "old_s": 1038,
+          "new_s": 885,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        },
+        {
+          "id": 51000,
+          "section": "R06",
+          "packets": 64,
+          "volume_ul": 40.0,
+          "old_s": 1043,
+          "new_s": 894,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        }
+      ],
+      "cut_calls": [
+        [
+          16,
+          13000
+        ],
+        [
+          16,
+          17000
+        ],
+        [
+          16,
+          17000
+        ],
+        [
+          16,
+          21000
+        ],
+        [
+          16,
+          23000
+        ],
+        [
+          16,
+          22000
+        ],
+        [
+          16,
+          27000
+        ]
+      ]
+    },
+    {
+      "overlap": {
+        "saved": 0,
+        "tail": 1,
+        "first_alone": 1212,
+        "joint": 2448
+      },
+      "projection": {},
+      "label": "C05",
+      "variant": "meter",
+      "timings": [
+        {
+          "id": 4013,
+          "section": "C05",
+          "packets": 64,
+          "volume_ul": 49.28,
+          "old_s": 1341,
+          "new_s": 1212,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        },
+        {
+          "id": 51002,
+          "section": "C06",
+          "packets": 64,
+          "volume_ul": 49.28,
+          "old_s": 1373,
+          "new_s": 1236,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        }
+      ],
+      "cut_calls": [
+        [
+          16,
+          7000
+        ],
+        [
+          16,
+          16000
+        ],
+        [
+          16,
+          16000
+        ],
+        [
+          16,
+          20000
+        ],
+        [
+          16,
+          23000
+        ],
+        [
+          16,
+          22000
+        ],
+        [
+          16,
+          27000
+        ]
+      ]
+    },
+    {
+      "label": "R05",
+      "variant": "layout",
+      "timings": [
+        {
+          "id": 2013,
+          "section": "R05",
+          "packets": 64,
+          "volume_ul": 40.0,
+          "old_s": 1038,
+          "new_s": 885,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        },
+        {
+          "id": 51000,
+          "section": "R06",
+          "packets": 64,
+          "volume_ul": 40.0,
+          "old_s": 1043,
+          "new_s": 894,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        }
+      ],
+      "cut_calls": [
+        [
+          16,
+          13000
+        ],
+        [
+          16,
+          17000
+        ],
+        [
+          16,
+          17000
+        ],
+        [
+          16,
+          21000
+        ],
+        [
+          16,
+          23000
+        ],
+        [
+          16,
+          22000
+        ],
+        [
+          16,
+          27000
+        ]
+      ]
+    },
+    {
+      "label": "C05",
+      "variant": "layout",
+      "timings": [
+        {
+          "id": 4013,
+          "section": "C05",
+          "packets": 64,
+          "volume_ul": 49.28,
+          "old_s": 1341,
+          "new_s": 1293,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        },
+        {
+          "id": 51002,
+          "section": "C06",
+          "packets": 64,
+          "volume_ul": 49.28,
+          "old_s": 1373,
+          "new_s": 1325,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        }
+      ],
+      "cut_calls": [
+        [
+          16,
+          7000
+        ],
+        [
+          16,
+          16000
+        ],
+        [
+          16,
+          16000
+        ],
+        [
+          16,
+          20000
+        ],
+        [
+          16,
+          23000
+        ],
+        [
+          16,
+          22000
+        ],
+        [
+          16,
+          27000
+        ]
+      ]
+    },
+    {
+      "label": "R05",
+      "variant": "layout+meter",
+      "timings": [
+        {
+          "id": 2013,
+          "section": "R05",
+          "packets": 64,
+          "volume_ul": 40.0,
+          "old_s": 1038,
+          "new_s": 885,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        },
+        {
+          "id": 51000,
+          "section": "R06",
+          "packets": 64,
+          "volume_ul": 40.0,
+          "old_s": 1043,
+          "new_s": 894,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        }
+      ],
+      "cut_calls": [
+        [
+          16,
+          13000
+        ],
+        [
+          16,
+          17000
+        ],
+        [
+          16,
+          17000
+        ],
+        [
+          16,
+          21000
+        ],
+        [
+          16,
+          23000
+        ],
+        [
+          16,
+          22000
+        ],
+        [
+          16,
+          27000
+        ]
+      ]
+    },
+    {
+      "label": "C05",
+      "variant": "layout+meter",
+      "timings": [
+        {
+          "id": 4013,
+          "section": "C05",
+          "packets": 64,
+          "volume_ul": 49.28,
+          "old_s": 1341,
+          "new_s": 1212,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        },
+        {
+          "id": 51002,
+          "section": "C06",
+          "packets": 64,
+          "volume_ul": 49.28,
+          "old_s": 1373,
+          "new_s": 1236,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        }
+      ],
+      "cut_calls": [
+        [
+          16,
+          7000
+        ],
+        [
+          16,
+          16000
+        ],
+        [
+          16,
+          16000
+        ],
+        [
+          16,
+          20000
+        ],
+        [
+          16,
+          23000
+        ],
+        [
+          16,
+          22000
+        ],
+        [
+          16,
+          27000
+        ]
+      ]
+    },
+    {
+      "overlap": {
+        "saved": 0,
+        "tail": 1,
+        "first_alone": 497,
+        "joint": 970
+      },
+      "projection": {
+        "2013": {
+          "nonempty_frames": 485,
+          "minimum_clearance_at_least": 8
+        },
+        "51000": {
+          "nonempty_frames": 461,
+          "minimum_clearance_at_least": 8
+        }
+      },
+      "label": "R05",
+      "variant": "wide+meter",
+      "timings": [
+        {
+          "id": 2013,
+          "section": "R05",
+          "packets": 32,
+          "volume_ul": 40.0,
+          "old_s": 1038,
+          "new_s": 497,
+          "endpoint": [
+            44,
+            188,
+            8,
+            4
+          ],
+          "final_mask_matches": true
+        },
+        {
+          "id": 51000,
+          "section": "R06",
+          "packets": 32,
+          "volume_ul": 40.0,
+          "old_s": 1043,
+          "new_s": 473,
+          "endpoint": [
+            44,
+            188,
+            8,
+            4
+          ],
+          "final_mask_matches": true
+        }
+      ],
+      "cut_calls": [
+        [
+          16,
+          13000
+        ],
+        [
+          16,
+          17000
+        ],
+        [
+          16,
+          23000
+        ]
+      ]
+    },
+    {
+      "overlap": {
+        "saved": 0,
+        "tail": 1,
+        "first_alone": 734,
+        "joint": 1465
+      },
+      "projection": {
+        "4013": {
+          "nonempty_frames": 723,
+          "minimum_clearance_at_least": 8
+        },
+        "51002": {
+          "nonempty_frames": 719,
+          "minimum_clearance_at_least": 8
+        }
+      },
+      "label": "C05",
+      "variant": "wide+meter",
+      "timings": [
+        {
+          "id": 4013,
+          "section": "C05",
+          "packets": 32,
+          "volume_ul": 49.28,
+          "old_s": 1341,
+          "new_s": 734,
+          "endpoint": [
+            44,
+            188,
+            8,
+            4
+          ],
+          "final_mask_matches": true
+        },
+        {
+          "id": 51002,
+          "section": "C06",
+          "packets": 32,
+          "volume_ul": 49.28,
+          "old_s": 1373,
+          "new_s": 731,
+          "endpoint": [
+            44,
+            188,
+            8,
+            4
+          ],
+          "final_mask_matches": true
+        }
+      ],
+      "cut_calls": [
+        [
+          16,
+          7000
+        ],
+        [
+          16,
+          16000
+        ],
+        [
+          16,
+          23000
+        ]
+      ]
+    },
+    {
+      "overlap": {
+        "saved": 29,
+        "tail": 30,
+        "first_alone": 464,
+        "joint": 937
+      },
+      "projection": {
+        "2013": {
+          "nonempty_frames": 481,
+          "minimum_clearance_at_least": 8
+        },
+        "51000": {
+          "nonempty_frames": 461,
+          "minimum_clearance_at_least": 8
+        }
+      },
+      "label": "R05",
+      "variant": "wide+meter+return",
+      "timings": [
+        {
+          "id": 2013,
+          "section": "R05",
+          "packets": 32,
+          "volume_ul": 40.0,
+          "old_s": 1038,
+          "new_s": 493,
+          "endpoint": [
+            44,
+            188,
+            8,
+            4
+          ],
+          "final_mask_matches": true
+        },
+        {
+          "id": 51000,
+          "section": "R06",
+          "packets": 32,
+          "volume_ul": 40.0,
+          "old_s": 1043,
+          "new_s": 473,
+          "endpoint": [
+            44,
+            188,
+            8,
+            4
+          ],
+          "final_mask_matches": true
+        }
+      ],
+      "cut_calls": [
+        [
+          16,
+          13000
+        ],
+        [
+          16,
+          17000
+        ],
+        [
+          16,
+          23000
+        ]
+      ]
+    },
+    {
+      "overlap": {
+        "saved": 42,
+        "tail": 159,
+        "first_alone": 688,
+        "joint": 1419
+      },
+      "projection": {
+        "4013": {
+          "nonempty_frames": 719,
+          "minimum_clearance_at_least": 8
+        },
+        "51002": {
+          "nonempty_frames": 719,
+          "minimum_clearance_at_least": 8
+        }
+      },
+      "label": "C05",
+      "variant": "wide+meter+return",
+      "timings": [
+        {
+          "id": 4013,
+          "section": "C05",
+          "packets": 32,
+          "volume_ul": 49.28,
+          "old_s": 1341,
+          "new_s": 730,
+          "endpoint": [
+            44,
+            188,
+            8,
+            4
+          ],
+          "final_mask_matches": true
+        },
+        {
+          "id": 51002,
+          "section": "C06",
+          "packets": 32,
+          "volume_ul": 49.28,
+          "old_s": 1373,
+          "new_s": 731,
+          "endpoint": [
+            44,
+            188,
+            8,
+            4
+          ],
+          "final_mask_matches": true
+        }
+      ],
+      "cut_calls": [
+        [
+          16,
+          7000
+        ],
+        [
+          16,
+          16000
+        ],
+        [
+          16,
+          23000
+        ]
+      ]
+    },
+    {
+      "label": "R05",
+      "variant": "cut+gap+refill",
+      "timings": [
+        {
+          "id": 2013,
+          "section": "R05",
+          "packets": 64,
+          "volume_ul": 40.0,
+          "old_s": 1038,
+          "new_s": 891,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        },
+        {
+          "id": 51000,
+          "section": "R06",
+          "packets": 64,
+          "volume_ul": 40.0,
+          "old_s": 1043,
+          "new_s": 884,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        }
+      ],
+      "cut_calls": [
+        [
+          16,
+          13000
+        ],
+        [
+          16,
+          9000
+        ],
+        [
+          16,
+          9000
+        ],
+        [
+          16,
+          13000
+        ],
+        [
+          16,
+          15000
+        ],
+        [
+          16,
+          14000
+        ],
+        [
+          16,
+          19000
+        ]
+      ]
+    },
+    {
+      "label": "C05",
+      "variant": "cut+gap+refill",
+      "timings": [
+        {
+          "id": 4013,
+          "section": "C05",
+          "packets": 64,
+          "volume_ul": 49.28,
+          "old_s": 1341,
+          "new_s": 828,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        },
+        {
+          "id": 51002,
+          "section": "C06",
+          "packets": 64,
+          "volume_ul": 49.28,
+          "old_s": 1373,
+          "new_s": 841,
+          "endpoint": [
+            46,
+            188,
+            4,
+            4
+          ],
+          "final_mask_matches": true
+        }
+      ],
+      "cut_calls": [
+        [
+          16,
+          7000
+        ],
+        [
+          16,
+          8000
+        ],
+        [
+          16,
+          8000
+        ],
+        [
+          16,
+          12000
+        ],
+        [
+          16,
+          15000
+        ],
+        [
+          16,
+          14000
+        ],
+        [
+          16,
+          19000
+        ]
+      ]
+    }
+  ],
+  "failures": {
+    "R05 inside4": "RuntimeError: 流水线排废死锁 @step504: [('LIQA15_1_1_1', (46, 167, 4, 4), '+Y'), ('LIQA14_1_1_1', (46, 159, 4, 4), '+Y'), ('LIQA13_1_1_1', (46, 151, 4, 4), '+Y'), ('LIQA12_1_1_1', (46, 143, 4, 4), '+Y'), ('LIQA11_1_1_1', (46, 135, 4, 4), '+Y'), ('LIQA10_1_1_1', (46, 127, 4, 4), '+Y')]"
+  },
+  "inlet": [
+    {
+      "wide": false,
+      "seconds": 1424,
+      "handoff_seconds": 0,
+      "packets": 64,
+      "sources": 4
+    },
+    {
+      "wide": true,
+      "seconds": 821,
+      "handoff_seconds": 2,
+      "packets": 32,
+      "sources": 4
+    }
+  ],
+  "adjusted_single_column": {
+    "6": {
+      "A02": 1,
+      "A03": 383,
+      "A04": 596,
+      "A05": 820,
+      "A06": 457,
+      "A08": 637,
+      "A09": 552,
+      "A10": 9905,
+      "R02": 1424,
+      "R03": 345,
+      "R04": 496,
+      "R05": 819,
+      "R06": 886,
+      "R08": 521,
+      "R09": 300,
+      "R11": 199,
+      "R13": 521,
+      "R14": 300,
+      "R16": 199,
+      "R18": 521,
+      "R19": 808,
+      "B02": 1,
+      "B03": 447,
+      "B04": 599,
+      "B05": 395,
+      "B07": 191,
+      "B08": 9,
+      "B09": 477,
+      "B11": 771,
+      "B12": 426,
+      "B13": 752,
+      "B15": 402,
+      "B16": 306,
+      "C02": 856,
+      "C03": 95,
+      "C04": 304,
+      "C05": 1212,
+      "C06": 1236,
+      "C08": 521,
+      "C09": 379,
+      "C11": 521,
+      "C12": 379,
+      "C14": 521,
+      "C15": 808,
+      "C17": 139,
+      "C18": 808
+    },
+    "4": {
+      "A02": 1,
+      "A03": 383,
+      "A04": 596,
+      "A05": 820,
+      "A06": 457,
+      "A08": 637,
+      "A09": 552,
+      "A10": 9905,
+      "R02": 821,
+      "R03": 345,
+      "R04": 496,
+      "R05": 464,
+      "R06": 473,
+      "R08": 521,
+      "R09": 300,
+      "R11": 199,
+      "R13": 521,
+      "R14": 300,
+      "R16": 199,
+      "R18": 521,
+      "R19": 808,
+      "B02": 1,
+      "B03": 447,
+      "B04": 599,
+      "B05": 395,
+      "B07": 191,
+      "B08": 9,
+      "B09": 477,
+      "B11": 771,
+      "B12": 426,
+      "B13": 752,
+      "B15": 402,
+      "B16": 306,
+      "C02": 856,
+      "C03": 95,
+      "C04": 304,
+      "C05": 688,
+      "C06": 731,
+      "C08": 521,
+      "C09": 379,
+      "C11": 521,
+      "C12": 379,
+      "C14": 521,
+      "C15": 808,
+      "C17": 139,
+      "C18": 808
+    }
+  },
+  "models": [
+    {
+      "columns": 6,
+      "samples": 96,
+      "model": "ideal",
+      "to_product": 30969,
+      "to_clean": 33245,
+      "samples_per_hour": 10.395548202737254
+    },
+    {
+      "columns": 6,
+      "samples": 96,
+      "model": "ports",
+      "to_product": 49844,
+      "to_clean": 53736,
+      "samples_per_hour": 6.43144260830728
+    },
+    {
+      "columns": 6,
+      "samples": 96,
+      "model": "exclusive",
+      "to_product": 61188,
+      "to_clean": 65080,
+      "samples_per_hour": 5.3103872157344805
+    },
+    {
+      "columns": 6,
+      "samples": 96,
+      "model": "one_drain",
+      "to_product": 49844,
+      "to_clean": 53736,
+      "samples_per_hour": 6.43144260830728
+    },
+    {
+      "columns": 4,
+      "samples": 64,
+      "model": "ideal",
+      "to_product": 28569,
+      "to_clean": 30845,
+      "samples_per_hour": 7.469606094991084
+    },
+    {
+      "columns": 4,
+      "samples": 64,
+      "model": "ports",
+      "to_product": 35136,
+      "to_clean": 39028,
+      "samples_per_hour": 5.903453930511428
+    },
+    {
+      "columns": 4,
+      "samples": 64,
+      "model": "exclusive",
+      "to_product": 42982,
+      "to_clean": 46874,
+      "samples_per_hour": 4.9153048598370095
+    },
+    {
+      "columns": 4,
+      "samples": 64,
+      "model": "one_drain",
+      "to_product": 37492,
+      "to_clean": 41384,
+      "samples_per_hour": 5.567369031509762
+    }
+  ]
+}
