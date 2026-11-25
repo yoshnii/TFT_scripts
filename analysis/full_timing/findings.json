@@ -1,0 +1,202 @@
+{
+  "source_sha": "8f9572a3073c15e4e08b27c5d2085ea25ffcb080e0d404cd0c2036c4f9c46a14",
+  "wgs_sha": "9420afc02dbb575e59dfd05893d9af6104f97e2d2e6fab0356e239b92d62003c",
+  "totals": {
+    "PTseq16": {
+      "进样与试剂配送": 4943,
+      "独立混匀": 3396,
+      "非PCR温控": 1967,
+      "分取与液相排废": 5033,
+      "PCR": 9905,
+      "结合孵育及磁吸": 800,
+      "洗脱回溶与产物回收": 3840,
+      "排珠与清理": 1329
+    },
+    "WGS16": {
+      "非PCR温控": 2770,
+      "进样与试剂配送": 357,
+      "独立混匀": 575,
+      "结合孵育及磁吸": 1260,
+      "分取与液相排废": 592,
+      "洗脱回溶与产物回收": 949,
+      "排珠与清理": 473
+    }
+  },
+  "delivery": {
+    "A02": 1,
+    "A03": 383,
+    "A08": 637,
+    "R02": 1424,
+    "B02": 1,
+    "B03": 447,
+    "B07": 12,
+    "B08": 9,
+    "B11": 771,
+    "B15": 402,
+    "C02": 856
+  },
+  "feed_windows": {
+    "A03": {
+      "before_first_exit": 75,
+      "dispatch": 266,
+      "after_last_top_clear": 42
+    },
+    "A08": {
+      "before_first_exit": 145,
+      "dispatch": 386,
+      "after_last_top_clear": 106
+    },
+    "R02": {
+      "before_first_exit": 150,
+      "dispatch": 1242,
+      "after_last_top_clear": 32
+    },
+    "B03": {
+      "before_first_exit": 125,
+      "dispatch": 279,
+      "after_last_top_clear": 43
+    },
+    "B11": {
+      "before_first_exit": 138,
+      "dispatch": 600,
+      "after_last_top_clear": 33
+    },
+    "B15": {
+      "before_first_exit": 114,
+      "dispatch": 253,
+      "after_last_top_clear": 35
+    },
+    "C02": {
+      "before_first_exit": 145,
+      "dispatch": 687,
+      "after_last_top_clear": 24
+    }
+  },
+  "elution_pairs": [
+    [
+      2040,
+      95
+    ],
+    [
+      1800,
+      854
+    ]
+  ],
+  "base_difference": {
+    "进样与试剂配送": 4586,
+    "独立混匀": 2821,
+    "非PCR温控": -803,
+    "分取与液相排废": 4441,
+    "PCR": 9905,
+    "结合孵育及磁吸": -460,
+    "洗脱回溶与产物回收": 2891,
+    "排珠与清理": 856
+  },
+  "candidate_difference": {
+    "6": {
+      "进样与试剂配送": 4124,
+      "独立混匀": 2821,
+      "非PCR温控": -803,
+      "分取与液相排废": 4197,
+      "PCR": 9905,
+      "结合孵育及磁吸": -460,
+      "洗脱回溶与产物回收": 2891,
+      "排珠与清理": 856
+    },
+    "4": {
+      "进样与试剂配送": 3521,
+      "独立混匀": 2821,
+      "非PCR温控": -803,
+      "分取与液相排废": 2400,
+      "PCR": 9905,
+      "结合孵育及磁吸": -460,
+      "洗脱回溶与产物回收": 2891,
+      "排珠与清理": 856
+    }
+  },
+  "estimated_times": {
+    "6": {
+      "product_16": 30507,
+      "clean_16": 32783,
+      "full_product": 49382,
+      "full_clean": 53274,
+      "full_per_hour": 6.487217028944701
+    },
+    "4": {
+      "product_16": 28107,
+      "clean_16": 30383,
+      "full_product": 34674,
+      "full_clean": 38566,
+      "full_per_hour": 5.974174143027537
+    }
+  },
+  "interior_moves_per_round": {
+    "A04": 54,
+    "A09": 50,
+    "R03": 30,
+    "R08": 46,
+    "R13": 46,
+    "R18": 46,
+    "B04": 54,
+    "B09": 44,
+    "B12": 38,
+    "B16": 26,
+    "C03": 6,
+    "C08": 46,
+    "C11": 46,
+    "C14": 46
+  },
+  "mixing_periods": {
+    "A04": 57,
+    "A09": 53,
+    "R03": 33,
+    "R08": 49,
+    "R13": 49,
+    "R18": 49,
+    "B04": 57,
+    "B09": 47,
+    "B12": 41,
+    "B16": 29,
+    "C03": 9,
+    "C08": 49,
+    "C11": 49,
+    "C14": 49
+  },
+  "per_round_to_product": 571,
+  "prefix_overlap": {
+    "A06→A08": {
+      "eligible_prefix": 145,
+      "resident_keep": 30,
+      "overlap": 115
+    },
+    "B09→B11": {
+      "eligible_prefix": 138,
+      "resident_keep": 38,
+      "overlap": 100
+    },
+    "B16→C02": {
+      "eligible_prefix": 145,
+      "resident_keep": 25,
+      "overlap": 120
+    }
+  },
+  "corridor_overlap": {
+    "A06→A08": {
+      "eligible_prefix": 225,
+      "resident_keep": 30,
+      "overlap": 195
+    },
+    "B09→B11": {
+      "eligible_prefix": 294,
+      "resident_keep": 38,
+      "overlap": 130
+    },
+    "B16→C02": {
+      "eligible_prefix": 290,
+      "resident_keep": 25,
+      "overlap": 137
+    }
+  },
+  "pcr_hold": 4320,
+  "wgs_program_s": 6976
+}
