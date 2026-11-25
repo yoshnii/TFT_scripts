@@ -1,0 +1,141 @@
+{
+  "main_hash": "ba5ac49b4b99ea07dfe4954ebda0a03db673f30d0e32ae78f56a538ce7780f78",
+  "wgs_hash": "9420afc02dbb575e59dfd05893d9af6104f97e2d2e6fab0356e239b92d62003c",
+  "counts": [
+    61,
+    33
+  ],
+  "pt_product": 31388,
+  "wgs_product": 6976,
+  "difference": 24412,
+  "pcr_share": 0.4057021137145666,
+  "non_pcr_gap": 14508,
+  "by_category": [
+    [
+      "PCR",
+      9904,
+      0,
+      9904
+    ],
+    [
+      "分取与液相排废",
+      5349,
+      592,
+      4757
+    ],
+    [
+      "进样与试剂配送",
+      4643,
+      357,
+      4286
+    ],
+    [
+      "洗脱回溶与产物回收",
+      3844,
+      949,
+      2895
+    ],
+    [
+      "独立混匀",
+      3394,
+      575,
+      2819
+    ],
+    [
+      "排珠与清理",
+      1488,
+      473,
+      1015
+    ],
+    [
+      "结合孵育及磁吸",
+      800,
+      1260,
+      -460
+    ],
+    [
+      "非PCR温控",
+      1966,
+      2770,
+      -804
+    ]
+  ],
+  "capacity": {
+    "6": {
+      "single_column": {
+        "product": 31388,
+        "clean": 33982,
+        "samples_per_hour": 1.695
+      },
+      "shared_F": {
+        "product": 74148,
+        "clean": 86402,
+        "samples_per_hour": 4.0
+      },
+      "two_F_sets": {
+        "product": 56757,
+        "clean": 63215,
+        "samples_per_hour": 5.467
+      },
+      "exclusive_inlet": {
+        "product": 86200,
+        "clean": 98454,
+        "samples_per_hour": 3.51
+      },
+      "shared_bottom_band": {
+        "product": 73023,
+        "clean": 84957,
+        "samples_per_hour": 4.068
+      },
+      "band_seconds": {
+        "A06": 493,
+        "B07": 217,
+        "R05": 950,
+        "R06": 961,
+        "C05": 1226,
+        "C06": 1236,
+        "R19": 934,
+        "C15": 934,
+        "C18": 934
+      }
+    },
+    "4": {
+      "single_column": {
+        "product": 29132,
+        "clean": 31726,
+        "samples_per_hour": 1.816
+      },
+      "shared_F": {
+        "product": 46679,
+        "clean": 55069,
+        "samples_per_hour": 4.184
+      },
+      "two_F_sets": {
+        "product": 38359,
+        "clean": 42885,
+        "samples_per_hour": 5.373
+      },
+      "exclusive_inlet": {
+        "product": 54999,
+        "clean": 63389,
+        "samples_per_hour": 3.635
+      },
+      "shared_bottom_band": {
+        "product": 46145,
+        "clean": 54343,
+        "samples_per_hour": 4.24
+      },
+      "band_seconds": {
+        "A06": 493,
+        "B07": 217,
+        "R05": 644,
+        "R06": 643,
+        "C05": 740,
+        "C06": 740,
+        "R19": 934,
+        "C15": 934,
+        "C18": 934
+      }
+    }
+  }
+}

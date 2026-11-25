@@ -1,0 +1,178 @@
+{
+  "R05": {
+    "base": {
+      "case": "R05",
+      "variant": "base",
+      "seconds": [
+        1038,
+        970
+      ],
+      "overlap": 73,
+      "packets": 128,
+      "ul_per_stop": 40
+    },
+    "cut": {
+      "case": "R05",
+      "variant": "cut",
+      "seconds": [
+        1014,
+        1014
+      ],
+      "overlap": 5,
+      "packets": 128,
+      "ul_per_stop": 40
+    },
+    "gap": {
+      "case": "R05",
+      "variant": "gap",
+      "seconds": [
+        1038,
+        970
+      ],
+      "overlap": 73,
+      "packets": 128,
+      "ul_per_stop": 40
+    },
+    "refill": {
+      "case": "R05",
+      "variant": "refill",
+      "seconds": [
+        1038,
+        970
+      ],
+      "overlap": 73,
+      "packets": 128,
+      "ul_per_stop": 40
+    },
+    "wide": {
+      "case": "R05",
+      "variant": "wide",
+      "bottom_band_s": [
+        644,
+        643
+      ],
+      "seconds": [
+        715,
+        656
+      ],
+      "overlap": 38,
+      "packets": 64,
+      "ul_per_stop": 40
+    },
+    "width_only": {
+      "case": "R05",
+      "variant": "width_only",
+      "bottom_band_s": [
+        950,
+        961
+      ],
+      "seconds": [
+        1038,
+        970
+      ],
+      "overlap": 73,
+      "packets": 128,
+      "ul_per_stop": 40
+    }
+  },
+  "C05": {
+    "base": {
+      "case": "C05",
+      "variant": "base",
+      "seconds": [
+        1298,
+        1260
+      ],
+      "overlap": 62,
+      "packets": 128,
+      "ul_per_stop": 49.28
+    },
+    "cut": {
+      "case": "C05",
+      "variant": "cut",
+      "seconds": [
+        1274,
+        1264
+      ],
+      "overlap": 34,
+      "packets": 128,
+      "ul_per_stop": 49.28
+    },
+    "gap": {
+      "case": "C05",
+      "variant": "gap",
+      "seconds": [
+        1298,
+        1260
+      ],
+      "overlap": 62,
+      "packets": 128,
+      "ul_per_stop": 49.28
+    },
+    "refill": {
+      "failure": "RuntimeError: 流水线排废死锁 @step637"
+    },
+    "wide": {
+      "case": "C05",
+      "variant": "wide",
+      "bottom_band_s": [
+        740,
+        740
+      ],
+      "seconds": [
+        789,
+        753
+      ],
+      "overlap": 38,
+      "packets": 64,
+      "ul_per_stop": 49.28
+    },
+    "width_only": {
+      "case": "C05",
+      "variant": "width_only",
+      "bottom_band_s": [
+        1226,
+        1236
+      ],
+      "seconds": [
+        1298,
+        1260
+      ],
+      "overlap": 62,
+      "packets": 128,
+      "ul_per_stop": 49.28
+    }
+  },
+  "R02": {
+    "base": {
+      "wide": false,
+      "seconds": 1424,
+      "handoff_seconds": 0,
+      "packets": 64,
+      "sources": 4
+    },
+    "wide": {
+      "wide": true,
+      "seconds": 821,
+      "handoff_seconds": 2,
+      "packets": 32,
+      "sources": 4
+    },
+    "width_only": {
+      "variant": "width_only",
+      "wide": false,
+      "seconds": 1424,
+      "handoff_seconds": 0,
+      "packets": 64,
+      "sources": 4
+    },
+    "six_outer": {
+      "variant": "six_outer",
+      "wide": true,
+      "seconds": 821,
+      "handoff_seconds": 2,
+      "packets": 32,
+      "sources": 4
+    }
+  }
+}
