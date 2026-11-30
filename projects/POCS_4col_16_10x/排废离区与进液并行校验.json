@@ -11,30 +11,11 @@
     "B09": 2,
     "B11": 18
   },
-  "A06": {
-    "exit_s": 178,
-    "retained_ready_s": 178,
-    "first_entry_s": 234,
-    "all_wells_final_frame_s": 588,
-    "waste_end_s": 474,
-    "prepared_trace_seconds_before_release": 178,
-    "synchronous_merge_s": 588,
-    "window_s": 596
-  },
-  "B07": {
-    "exit_s": 14,
-    "barcode_merge_start_s": 14,
-    "barcode_merge_final_frame_s": 19,
-    "ligation_prep_first_move_s": 4,
-    "waste_end_s": 232,
-    "ligation_entry_after_mix_s": 14
-  },
   "hardware_run": false,
-  "native_sha256": "948cd78953966fbc340be5d621ec329c5821c7f4742ef44e7b026cf3dac489b0",
-  "timing_origin": "A06起点；B07按原排废指令3019起点（组内第2秒）",
+  "native_sha256": "91bd863e1fcfb1d6eff9b6c05c4f47a5b73094ca4dd3e7e08d390faf614adfc5",
   "before_loading_consolidation_s": 32002,
   "loading_consolidation_saved_s": 2,
-  "published_full_s": 30525,
+  "published_full_s": 29375,
   "B16_C02": {
     "single_s": 859,
     "dual_s": 802,
@@ -50,5 +31,108 @@
       16
     ],
     "simultaneous_dual_descent_frames": 194
+  },
+  "prior_fixed_port_timing": {
+    "A06": {
+      "exit_s": 178,
+      "retained_ready_s": 178,
+      "first_entry_s": 234,
+      "all_wells_final_frame_s": 539,
+      "waste_end_s": 474,
+      "prepared_trace_seconds_before_release": 178,
+      "synchronous_merge_s": 539,
+      "window_s": 547
+    },
+    "B07": {
+      "exit_s": 14,
+      "barcode_merge_start_s": 14,
+      "barcode_merge_final_frame_s": 19,
+      "ligation_prep_first_move_s": 4,
+      "waste_end_s": 232,
+      "ligation_entry_after_mix_s": 14
+    },
+    "timing_origin": "A06起点；B07按原排废指令3019起点（组内第2秒）"
+  },
+  "bottom_edge": {
+    "before_s": 30476,
+    "after_s": 29375,
+    "sections": {
+      "A06": {
+        "before_s": 547,
+        "after_s": 721,
+        "packets": 32,
+        "total_ul": 24.0,
+        "left_packets": 16,
+        "right_packets": 16
+      },
+      "R05": {
+        "before_s": 976,
+        "after_s": 744,
+        "packets": 64,
+        "total_ul": 40.0,
+        "left_packets": 32,
+        "right_packets": 32
+      },
+      "R06": {
+        "before_s": 927,
+        "after_s": 640,
+        "packets": 64,
+        "total_ul": 40.0,
+        "left_packets": 32,
+        "right_packets": 32
+      },
+      "R19": {
+        "before_s": 766,
+        "after_s": 692,
+        "packets": 64,
+        "total_ul": 48.0,
+        "left_packets": 32,
+        "right_packets": 32
+      },
+      "B07": {
+        "before_s": 962,
+        "after_s": 1004,
+        "packets": 16,
+        "total_ul": 9.6,
+        "left_packets": 8,
+        "right_packets": 8
+      },
+      "C05": {
+        "before_s": 953,
+        "after_s": 692,
+        "packets": 64,
+        "total_ul": 49.28,
+        "left_packets": 32,
+        "right_packets": 32
+      },
+      "C06": {
+        "before_s": 931,
+        "after_s": 640,
+        "packets": 64,
+        "total_ul": 49.28,
+        "left_packets": 32,
+        "right_packets": 32
+      },
+      "C15": {
+        "before_s": 766,
+        "after_s": 692,
+        "packets": 64,
+        "total_ul": 48.0,
+        "left_packets": 32,
+        "right_packets": 32
+      },
+      "C18": {
+        "before_s": 770,
+        "after_s": 672,
+        "packets": 64,
+        "total_ul": 48.0,
+        "left_packets": 32,
+        "right_packets": 32
+      }
+    },
+    "edge_y": 191,
+    "left_x": 7,
+    "right_x": 68,
+    "wet_run": false
   }
 }

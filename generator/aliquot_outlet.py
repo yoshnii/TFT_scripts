@@ -149,4 +149,8 @@ def update(data,overview_name):
     direct_mix_handoff(data,overview_name)
     from bead_inlet import update as update_bead_inlet
     update_bead_inlet(data,overview_name)
+    from continuous_sections import update as join_handoffs
+    join_handoffs(data,overview_name)
+    from four_column_edge import update as use_edge_drain
+    use_edge_drain(data,overview_name)
     return trials

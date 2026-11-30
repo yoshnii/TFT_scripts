@@ -21,14 +21,12 @@
     <Command Position="0,210" SequenceTypeId="0" ID="1018" Name="液滴持续通电保持（循环至温控结束）" Type="2" ScriptHead="" />
     <Command Position="0,240" SequenceTypeId="0" ID="78000" Name="【手工加液・流程组结束】E1/E2 AMP 32.00µL · A1-A16 · 第1/1批 · 加好后运行下一流程组" Type="2" ScriptHead="" />
   </Flow>
-  <Flow Position="35,536.03" ID="1019" Name="A06 cDNA结束逐级对半：2.00→1.00→0.50µL；每道弃1.50µL · F3/F1 运行期间手工回收（末帧撤除回收电极）" Type="0" Expandgroup="">
+  <Flow Position="35,536.03" ID="1019" Name="A06 cDNA 排废、扩增液分装配送及同步合并 · 双侧直下至片底撤电" Type="0" Expandgroup="">
     <Command Position="0,0" SequenceTypeId="0" ID="1020" Name="劈裂: 保留 0.50µL" Type="2" ScriptHead="" />
-    <Command Position="0,30" SequenceTypeId="0" ID="1021" Name="cDNA多余液体 切成小块 → 依次出空隙 → 底边孔大滴 → 抽走 · 【手工吸液・组结束】F3/F1 24.000µL · 运行期间配合吸液，回收电极已撤除；确认吸净后运行下一组" Type="2" ScriptHead="" />
-  </Flow>
-  <Flow Position="35,640.436" ID="50001" Name="A08 加靶向扩增反应液 2.00µL(台面预混) · 加液、分液、移液及融合" Type="0" Expandgroup="">
-    <Command Position="0,0" SequenceTypeId="0" ID="1023" Name="配送续行 · 样本定位与试剂并行" Type="2" ScriptHead="" />
-    <Command Position="0,30" SequenceTypeId="0" ID="1024" Name="配送续行 · 样本定位与试剂并行" Type="2" ScriptHead="" />
-    <Command Position="0,60" SequenceTypeId="0" ID="1025" Name="AMP 加液已完成 → 顶部拆成液珠 → 经空隙逐道送入 A 列" Type="2" ScriptHead="" />
+    <Command Position="0,30" SequenceTypeId="0" ID="1021" Name="cDNA余液 · 奇数行向右、偶数行向左，各滴到片底撤电" Type="2" ScriptHead="" />
+    <Command Position="0,60" SequenceTypeId="0" ID="1023" Name="配送续行 · 样本定位与试剂并行" Type="2" ScriptHead="" />
+    <Command Position="0,90" SequenceTypeId="0" ID="1024" Name="配送续行 · 样本定位与试剂并行" Type="2" ScriptHead="" />
+    <Command Position="0,120" SequenceTypeId="0" ID="1025" Name="AMP 加液已完成 → 顶部拆成液珠 → 经空隙逐道送入 A 列" Type="2" ScriptHead="" />
   </Flow>
   <Flow Position="35,849.248" ID="1026" Name="A09 往复混匀" Type="0" Expandgroup="">
     <Command Position="0,0" SequenceTypeId="0" ID="1027" Name="液滴左端定位 · 随后启动混匀（全部液滴带电）" Type="2" ScriptHead="" />
@@ -67,11 +65,11 @@
     <Command Position="0,30" SequenceTypeId="0" ID="2011" Name="5.00µL：20×5完整矩形；一格孔距、允许跨中线，仍在本反应区" Type="2" ScriptHead="" />
     <Command Position="0,60" SequenceTypeId="0" ID="2012" Name="[外部磁控]磁铁升起 捕获 180s 持续通电" Type="2" ScriptHead="" />
   </Flow>
-  <Flow Position="35,1475.68" ID="2013" Name="R05 液相移离磁珠 → 排废全部5.00µL（不保留计划液相） · F4/F3/F2/F1 待手工吸液（保持全部液滴上电）" Type="0" Expandgroup="">
-    <Command Position="0,0" SequenceTypeId="0" ID="2014" Name="磁铁保持升起 · 分离 → 小矩形逐格切开移液 → 整排等齐汇液；按F1–F4几何容量流水收集，整批到齐后吸液；待手工吸出后续行，反应区只留磁珠 · 【手工吸液・组结束】F4/F3/F2/F1 40.000µL · 运行期间配合吸液，回收电极已撤除；确认吸净后运行下一组" Type="2" ScriptHead="" />
+  <Flow Position="35,1475.68" ID="2013" Name="R05 液相移离磁珠 → 排废全部5.00µL（不保留计划液相） · 双侧直下至片底撤电" Type="0" Expandgroup="">
+    <Command Position="0,0" SequenceTypeId="0" ID="2014" Name="磁铁保持升起，分离水相 · 奇数行向右、偶数行向左，各滴到片底撤电" Type="2" ScriptHead="" />
   </Flow>
-  <Flow Position="35,1580.09" ID="51000" Name="R06 液相移离磁珠 → 排废全部5.00µL（不保留计划液相） · F4/F3/F2/F1 待手工吸液（保持全部液滴上电）" Type="0" Expandgroup="">
-    <Command Position="0,0" SequenceTypeId="0" ID="60000" Name="磁铁保持升起 · 分离 → 小矩形逐格切开移液 → 整排等齐汇液；按F1–F4几何容量流水收集，整批到齐后吸液；待手工吸出后续行，反应区只留磁珠 · 【手工吸液・组结束】F4/F3/F2/F1 40.000µL · 运行期间配合吸液，回收电极已撤除；确认吸净后运行下一组" Type="2" ScriptHead="" />
+  <Flow Position="35,1580.09" ID="51000" Name="R06 液相移离磁珠 → 排废全部5.00µL（不保留计划液相） · 双侧直下至片底撤电" Type="0" Expandgroup="">
+    <Command Position="0,0" SequenceTypeId="0" ID="60000" Name="磁铁保持升起，分离水相 · 奇数行向右、偶数行向左，各滴到片底撤电" Type="2" ScriptHead="" />
   </Flow>
   <Flow Position="35,1684.5" ID="2017" Name="R08 纯化1第1次洗脱：溶解液 3.00µL → 产物离片 · 第1次磁铁落下重悬" Type="0" Expandgroup="">
     <Command Position="0,0" SequenceTypeId="0" ID="2016" Name="【手工加液】S孔×16 G15 3.00µL · A1-A16（每道3.00µL） · 第1/1批 · 加好后继续本组" Type="2" ScriptHead="" />
@@ -128,8 +126,8 @@
     <Command Position="0,90" SequenceTypeId="0" ID="2066" Name="往复混匀 · 单轮闭合循环（全部液滴带电）" Type="2" ScriptHead="" />
     <Command Position="0,120" ID="2067" Name="混匀10次 · 计时 490s（同步结束）" Type="2" />
   </Flow>
-  <Flow Position="35,2728.56" ID="2068" Name="R19 纯化1后排珠（非洗脱、非通道清洗） · 磁珠清理（48µL额外载液排废，非文库） · F4/F3/F2/F1 运行期间手工回收（末帧撤除回收电极）" Type="0" Expandgroup="">
-    <Command Position="0,0" SequenceTypeId="0" ID="2069" Name="3.00µL载液重悬后直接携珠排废，不扫洗反应区或通道 · 【手工吸液・组结束】F4/F3/F2/F1 48.000µL · 运行期间配合吸液，回收电极已撤除；确认吸净后运行下一组" Type="2" ScriptHead="" />
+  <Flow Position="35,2728.56" ID="2068" Name="R19 纯化1后排珠（非洗脱、非通道清洗） · 磁珠清理（48µL额外载液排废，非文库） · 双侧直下至片底撤电" Type="0" Expandgroup="">
+    <Command Position="0,0" SequenceTypeId="0" ID="2069" Name="携珠清理液 · 奇数行向右、偶数行向左，各滴到片底撤电" Type="2" ScriptHead="" />
   </Flow>
   <Flow Position="35,3250.59" ID="3002" Name="B02 均一化产物回片、末端修复液承接及融合" Type="0" Expandgroup="">
     <Command Position="0,0" SequenceTypeId="0" ID="3003" Name="承接准备 · 样本定位与后续试剂分液并行" Type="2" ScriptHead="" />
@@ -149,25 +147,20 @@
     <Command Position="0,120" ID="3015" Name="保温 4℃ 30s" Type="2" />
     <Command Position="0,150" SequenceTypeId="0" ID="3016" Name="液滴持续通电保持（循环至温控结束）" Type="2" ScriptHead="" />
   </Flow>
-  <Flow Position="35,3772.62" ID="50004" Name="B07 同配比接头预混液每道加1.20µL（16道共19.20µL），等分弃0.60µL、投入0.60µL · F1 待手工吸液（保持全部液滴上电） · 接头同步合并与连接液预分装" Type="0" Expandgroup="">
-    <Command Position="0,0" SequenceTypeId="0" ID="3018" Name="【手工加液】B孔×16 同配比条形码接头预混液（非稀释；保留G11 0.20 + G15 0.40） 1.20µL · A1-A16（各自barcode，每道加同配比预混液1.20µL，16道合计19.20µL；等分弃0.60µL、保留0.60µL） · 第1/1批 · 加好后继续本组；E1/E2 各11.20µL连接预混液" Type="2" ScriptHead="" />
-    <Command Position="0,30" SequenceTypeId="0" ID="3019" Name="各道同配比1.20µL接头预混液原位等分：0.60µL保留、0.60µL弃液，逐格拉开" Type="2" ScriptHead="" />
-    <Command Position="0,60" SequenceTypeId="0" ID="3020" Name="接头余液保持原形排废，孔旁收尾后撤电 · 【手工吸液・组结束】F1 9.600µL · 运行期间配合吸液，回收电极已撤除；确认吸净后运行下一组" Type="2" ScriptHead="" />
-  </Flow>
-  <Flow Position="35,3981.43" ID="51001" Name="B08 同配比接头预混液每道加1.20µL（16道共19.20µL），等分弃0.60µL、投入0.60µL · 接头合并后开始混匀定位" Type="0" Expandgroup="">
-    <Command Position="0,0" SequenceTypeId="0" ID="3021" Name="接头混匀前定位，入口试剂待命" Type="2" ScriptHead="" />
-    <Command Position="0,30" SequenceTypeId="0" ID="78010" Name="接头混匀前定位，入口试剂待命" Type="2" ScriptHead="" />
-  </Flow>
-  <Flow Position="35,4085.83" ID="3022" Name="B09 往复混匀" Type="0" Expandgroup="">
-    <Command Position="0,0" SequenceTypeId="0" ID="3023" Name="液滴左端定位 · 随后启动混匀（全部液滴带电）" Type="2" ScriptHead="" />
-    <Command Position="0,30" SequenceTypeId="0" ID="3024" Name="往复混匀 · 单轮闭合循环（全部液滴带电）" Type="2" ScriptHead="" />
-    <Command Position="0,60" ID="3025" Name="混匀前4轮 · 同步结束" Type="2" />
-    <Command Position="0,90" SequenceTypeId="0" ID="78011" Name="混匀余下6轮 · 与试剂配送并行（共10轮）" Type="2" ScriptHead="" />
-  </Flow>
-  <Flow Position="35,3772.62" ID="50005" Name="B11 加连接反应预混液 1.40µL (Buffer 1.00 + Ligase 0.40) · 加液、分液、移液及融合" Type="0" Expandgroup="">
-    <Command Position="0,0" SequenceTypeId="0" ID="3027" Name="配送续行 · 样本定位与试剂并行" Type="2" ScriptHead="" />
-    <Command Position="0,30" SequenceTypeId="0" ID="3028" Name="配送续行 · 样本定位与试剂并行" Type="2" ScriptHead="" />
-    <Command Position="0,60" SequenceTypeId="0" ID="3029" Name="LIG 加液已完成 → 顶部拆成液珠 → 经空隙逐道送入 A 列" Type="2" ScriptHead="" />
+  <Flow Position="35,3772.62" ID="50004" Name="B07 接头分液排废、混匀及连接预混液配送合并 · 双侧直下至片底撤电" Type="0" Expandgroup="">
+    <Command Position="0,0" SequenceTypeId="0" ID="79531" Name="偶数行样本定位，留出左侧排废通道" Type="2" ScriptHead="" />
+    <Command Position="0,30" SequenceTypeId="0" ID="3018" Name="【手工加液】B孔×16 同配比条形码接头预混液（非稀释；保留G11 0.20 + G15 0.40） 1.20µL · A1-A16（各自barcode，每道加同配比预混液1.20µL，16道合计19.20µL；等分弃0.60µL、保留0.60µL） · 第1/1批 · 加好后继续本组；E1/E2 各11.20µL连接预混液" Type="2" ScriptHead="" />
+    <Command Position="0,60" SequenceTypeId="0" ID="3019" Name="各道同配比1.20µL接头预混液原位等分：0.60µL保留、0.60µL弃液，逐格拉开" Type="2" ScriptHead="" />
+    <Command Position="0,90" SequenceTypeId="0" ID="3020" Name="接头余液 · 奇数行向右、偶数行向左，各滴到片底撤电" Type="2" ScriptHead="" />
+    <Command Position="0,120" SequenceTypeId="0" ID="3021" Name="接头混匀前定位，入口试剂待命" Type="2" ScriptHead="" />
+    <Command Position="0,150" SequenceTypeId="0" ID="78010" Name="接头混匀前定位，入口试剂待命" Type="2" ScriptHead="" />
+    <Command Position="0,180" SequenceTypeId="0" ID="3023" Name="液滴左端定位 · 随后启动混匀（全部液滴带电）" Type="2" ScriptHead="" />
+    <Command Position="0,210" SequenceTypeId="0" ID="3024" Name="往复混匀 · 单轮闭合循环（全部液滴带电）" Type="2" ScriptHead="" />
+    <Command Position="0,240" ID="3025" Name="混匀前4轮 · 同步结束" Type="2" />
+    <Command Position="0,270" SequenceTypeId="0" ID="78011" Name="混匀余下6轮 · 与试剂配送并行（共10轮）" Type="2" ScriptHead="" />
+    <Command Position="0,300" SequenceTypeId="0" ID="3027" Name="配送续行 · 样本定位与试剂并行" Type="2" ScriptHead="" />
+    <Command Position="0,330" SequenceTypeId="0" ID="3028" Name="配送续行 · 样本定位与试剂并行" Type="2" ScriptHead="" />
+    <Command Position="0,360" SequenceTypeId="0" ID="3029" Name="LIG 加液已完成 → 顶部拆成液珠 → 经空隙逐道送入 A 列" Type="2" ScriptHead="" />
   </Flow>
   <Flow Position="35,4399.05" ID="3030" Name="B12 往复混匀" Type="0" Expandgroup="">
     <Command Position="0,0" SequenceTypeId="0" ID="3031" Name="液滴左端定位 · 随后启动混匀（全部液滴带电）" Type="2" ScriptHead="" />
@@ -188,16 +181,14 @@
     <Command Position="0,60" SequenceTypeId="0" ID="3044" Name="EDTA 加液已完成 → 顶部拆成液珠 → 经空隙逐道送入 A 列" Type="2" ScriptHead="" />
     <Command Position="0,90" SequenceTypeId="0" ID="78020" Name="【手工加液・流程组结束】E1/E2 G16 28.16µL · A1-A16 · 第1/1批 · 加好后运行下一流程组" Type="2" ScriptHead="" />
   </Flow>
-  <Flow Position="35,4399.05" ID="3045" Name="B16 EDTA终止后轻柔往复混匀（片上移液不等同枪头吹打）" Type="0" Expandgroup="">
+  <Flow Position="35,4399.05" ID="3045" Name="B16 EDTA 混匀及纯化磁珠分装配送合并" Type="0" Expandgroup="">
     <Command Position="0,0" SequenceTypeId="0" ID="3046" Name="液滴左端定位 · 随后启动混匀（全部液滴带电）" Type="2" ScriptHead="" />
     <Command Position="0,30" SequenceTypeId="0" ID="3047" Name="往复混匀 · 单轮闭合循环（全部液滴带电）" Type="2" ScriptHead="" />
     <Command Position="0,60" ID="3048" Name="混匀前1轮 · 同步结束" Type="2" />
     <Command Position="0,90" SequenceTypeId="0" ID="78021" Name="混匀余下9轮 · 与试剂配送并行（共10轮）" Type="2" ScriptHead="" />
-  </Flow>
-  <Flow Position="35,4503.46" ID="50007" Name="C02 加磁珠(0.4××4.40µL) 1.76µL · 加液、分液、移液及融合" Type="0" Expandgroup="">
-    <Command Position="0,0" SequenceTypeId="0" ID="4001" Name="配送续行 · 样本定位与试剂并行" Type="2" ScriptHead="" />
-    <Command Position="0,30" SequenceTypeId="0" ID="4002" Name="配送续行 · 样本定位与试剂并行" Type="2" ScriptHead="" />
-    <Command Position="0,60" SequenceTypeId="0" ID="4003" Name="G16 加液已完成 → 顶部拆成液珠 → 经空隙逐道送入 A 列" Type="2" ScriptHead="" />
+    <Command Position="0,120" SequenceTypeId="0" ID="4001" Name="配送续行 · 样本定位与试剂并行" Type="2" ScriptHead="" />
+    <Command Position="0,150" SequenceTypeId="0" ID="4002" Name="配送续行 · 样本定位与试剂并行" Type="2" ScriptHead="" />
+    <Command Position="0,180" SequenceTypeId="0" ID="4003" Name="G16 加液已完成 → 顶部拆成液珠 → 经空隙逐道送入 A 列" Type="2" ScriptHead="" />
   </Flow>
   <Flow Position="35,4712.27" ID="4004" Name="C03 混匀孵育3min → 移至磁铁 → 磁吸 · 磁铁保持下降 · 结合混匀" Type="0" Expandgroup="">
     <Command Position="0,0" SequenceTypeId="0" ID="4005" Name="[外部磁控]确认磁铁已下降 · 液滴停 TEC 区" Type="2" ScriptHead="" />
@@ -210,11 +201,11 @@
     <Command Position="0,30" SequenceTypeId="0" ID="4011" Name="6.16µL实际液量：32×4完整承接框；一格孔距、允许跨中线，仍在本反应区" Type="2" ScriptHead="" />
     <Command Position="0,60" SequenceTypeId="0" ID="4012" Name="[外部磁控]磁铁升起 捕获 120s 持续通电" Type="2" ScriptHead="" />
   </Flow>
-  <Flow Position="35,4921.08" ID="4013" Name="C05 液相移离磁珠 → 排废全部6.16µL（不保留计划液相） · F4/F3/F2/F1 待手工吸液（保持全部液滴上电）" Type="0" Expandgroup="">
-    <Command Position="0,0" SequenceTypeId="0" ID="4014" Name="磁铁保持升起 · 分离 → 小矩形逐格切开移液 → 整排等齐汇液；按F1–F4几何容量流水收集，整批到齐后吸液；待手工吸出后续行，反应区只留磁珠 · 【手工吸液・组结束】F4/F3/F2/F1 49.280µL · 运行期间配合吸液，回收电极已撤除；确认吸净后运行下一组" Type="2" ScriptHead="" />
+  <Flow Position="35,4921.08" ID="4013" Name="C05 液相移离磁珠 → 排废全部6.16µL（不保留计划液相） · 双侧直下至片底撤电" Type="0" Expandgroup="">
+    <Command Position="0,0" SequenceTypeId="0" ID="4014" Name="磁铁保持升起，分离水相 · 奇数行向右、偶数行向左，各滴到片底撤电" Type="2" ScriptHead="" />
   </Flow>
-  <Flow Position="35,5025.49" ID="51002" Name="C06 液相移离磁珠 → 排废全部6.16µL（不保留计划液相） · F4/F3/F2/F1 待手工吸液（保持全部液滴上电）" Type="0" Expandgroup="">
-    <Command Position="0,0" SequenceTypeId="0" ID="60001" Name="磁铁保持升起 · 分离 → 小矩形逐格切开移液 → 整排等齐汇液；按F1–F4几何容量流水收集，整批到齐后吸液；待手工吸出后续行，反应区只留磁珠 · 【手工吸液・组结束】F4/F3/F2/F1 49.280µL · 运行期间配合吸液，回收电极已撤除；确认吸净后运行下一组" Type="2" ScriptHead="" />
+  <Flow Position="35,5025.49" ID="51002" Name="C06 液相移离磁珠 → 排废全部6.16µL（不保留计划液相） · 双侧直下至片底撤电" Type="0" Expandgroup="">
+    <Command Position="0,0" SequenceTypeId="0" ID="60001" Name="磁铁保持升起，分离水相 · 奇数行向右、偶数行向左，各滴到片底撤电" Type="2" ScriptHead="" />
   </Flow>
   <Flow Position="35,5547.52" ID="4017" Name="C08 纯化2第1次洗脱：EB 3.00µL → 成品离片 · 第1次磁铁落下重悬" Type="0" Expandgroup="">
     <Command Position="0,0" SequenceTypeId="0" ID="4016" Name="【手工加液】S孔×16 G18 3.00µL · A1-A16（每道3.00µL） · 第1/1批 · 加好后继续本组" Type="2" ScriptHead="" />
@@ -251,8 +242,8 @@
     <Command Position="0,90" SequenceTypeId="0" ID="4046" Name="往复混匀 · 单轮闭合循环（全部液滴带电）" Type="2" ScriptHead="" />
     <Command Position="0,120" ID="4047" Name="混匀10次 · 计时 490s（同步结束）" Type="2" />
   </Flow>
-  <Flow Position="35,5965.14" ID="4048" Name="C15 纯化2后排珠（非洗脱、非通道清洗） · 磁珠清理（48µL额外载液排废，非文库） · F4/F3/F2/F1 运行期间手工回收（末帧撤除回收电极）" Type="0" Expandgroup="">
-    <Command Position="0,0" SequenceTypeId="0" ID="4049" Name="3.00µL载液重悬后直接携珠排废，不扫洗反应区或通道 · 【手工吸液・组结束】F4/F3/F2/F1 48.000µL · 运行期间配合吸液，回收电极已撤除；确认吸净后运行下一组" Type="2" ScriptHead="" />
+  <Flow Position="35,5965.14" ID="4048" Name="C15 纯化2后排珠（非洗脱、非通道清洗） · 磁珠清理（48µL额外载液排废，非文库） · 双侧直下至片底撤电" Type="0" Expandgroup="">
+    <Command Position="0,0" SequenceTypeId="0" ID="4049" Name="携珠清理液 · 奇数行向右、偶数行向左，各滴到片底撤电" Type="2" ScriptHead="" />
   </Flow>
   <Flow Position="35,6069.55" ID="75010" Name="C17 新液清洗反应区及两侧通道（排珠完成后）" Type="0" Expandgroup="">
     <Command Position="0,0" SequenceTypeId="0" ID="75001" Name="【手工加液】S孔×16 G18 末尾清洗新液 3.00µL · A1-A16（每道3.00µL） · 第1/1批 · 加好后继续本组" Type="2" ScriptHead="" />
@@ -260,14 +251,13 @@
     <Command Position="0,60" SequenceTypeId="0" ID="75012" Name="奇偶行反向往返 · 每轮覆盖双路进液和排废通道" Type="2" ScriptHead="" />
     <Command Position="0,90" ID="75013" Name="两轮清洗计时 194s（同步结束）" Type="2" />
   </Flow>
-  <Flow Position="35,6278.36" ID="75020" Name="C18 清洗新液排废、孔旁收尾后撤电 · F4/F3/F2/F1 运行期间手工回收（末帧撤除回收电极）" Type="0" Expandgroup="">
-    <Command Position="0,0" SequenceTypeId="0" ID="75021" Name="不含磁珠的清洗液排至F孔，手工吸取后孔口电极全部撤除 · 【手工吸液・组结束】F4/F3/F2/F1 48.000µL · 运行期间配合吸液，回收电极已撤除；确认吸净后运行下一组" Type="2" ScriptHead="" />
+  <Flow Position="35,6278.36" ID="75020" Name="C18 清洗新液排废 · 双侧直下至片底撤电" Type="0" Expandgroup="">
+    <Command Position="0,0" SequenceTypeId="0" ID="75021" Name="清洗废液 · 奇数行向右、偶数行向左，各滴到片底撤电" Type="2" ScriptHead="" />
   </Flow>
   <Arrow StartID="1002" EndID="1006" />
   <Arrow StartID="1006" EndID="1010" />
   <Arrow StartID="1010" EndID="1019" />
-  <Arrow StartID="1019" EndID="50001" />
-  <Arrow StartID="50001" EndID="1026" />
+  <Arrow StartID="1019" EndID="1026" />
   <Arrow StartID="1026" EndID="1030" />
   <Arrow StartID="1030" EndID="50002" />
   <Arrow StartID="50002" EndID="2004" />
@@ -286,15 +276,11 @@
   <Arrow StartID="3002" EndID="3006" />
   <Arrow StartID="3006" EndID="3010" />
   <Arrow StartID="3010" EndID="50004" />
-  <Arrow StartID="50004" EndID="51001" />
-  <Arrow StartID="51001" EndID="3022" />
-  <Arrow StartID="3022" EndID="50005" />
-  <Arrow StartID="50005" EndID="3030" />
+  <Arrow StartID="50004" EndID="3030" />
   <Arrow StartID="3030" EndID="3034" />
   <Arrow StartID="3034" EndID="50006" />
   <Arrow StartID="50006" EndID="3045" />
-  <Arrow StartID="3045" EndID="50007" />
-  <Arrow StartID="50007" EndID="4004" />
+  <Arrow StartID="3045" EndID="4004" />
   <Arrow StartID="4004" EndID="4009" />
   <Arrow StartID="4009" EndID="4013" />
   <Arrow StartID="4013" EndID="51002" />
