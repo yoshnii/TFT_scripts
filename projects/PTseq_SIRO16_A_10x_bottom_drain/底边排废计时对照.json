@@ -1,7 +1,7 @@
 {
   "baseline": "d20d41d1eebc349bef67bec993979004e4e4f8a9",
   "main_seconds": 34750,
-  "test_seconds": 33731,
+  "test_seconds": 33489,
   "saved_seconds": 1019,
   "bottom_band_saved_seconds": 1163,
   "physical_bottom_last_electrode_y": 191,
@@ -157,5 +157,41 @@
   "baseline_native_reproduced": true,
   "identical_split_geometry_volume_and_dwell": true,
   "wet_run": false,
-  "script_sha256": "acb3e815d1b9b07c3e8a45ff546e8a4343cb2fbfd8f35f559766c4049a67b637"
+  "script_sha256": "8f9572a3073c15e4e08b27c5d2085ea25ffcb080e0d404cd0c2036c4f9c46a14",
+  "original_bottom_drain_seconds": 33731,
+  "direct_loading": {
+    "removed_sections": [
+      "A01",
+      "A07",
+      "R01",
+      "R07",
+      "R12",
+      "R17",
+      "B01",
+      "B06",
+      "B10",
+      "B14",
+      "C01",
+      "C07",
+      "C10",
+      "C13",
+      "C16"
+    ],
+    "manual_additions": 17,
+    "start_section": "A02",
+    "a08_before": {
+      "seconds": 853,
+      "peak_channel_packets": 8,
+      "both_channels_occupied_ms": 0
+    },
+    "a08_after": {
+      "seconds": 637,
+      "peak_channel_packets": 12,
+      "both_channels_occupied_ms": 284000
+    },
+    "before_seconds": 33731,
+    "after_seconds": 33489,
+    "saved_seconds": 242
+  },
+  "combined_saved_seconds": 1261
 }

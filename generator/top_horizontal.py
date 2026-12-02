@@ -210,6 +210,18 @@ def _deliver(S,reagent,vol,cols,tag,on_before_load=None,on_load=None,controlled=
         from host_motion import HostMotion
         S.host_motion=HostMotion(S,S.concurrent_host_targets)
     S.step(geom.HOLD_MS,changed=[])
+    dual_entry = reagent == 'AMP' and getattr(S, 'amp_dual_entry', False)
+    if dual_entry:
+        # Preserve the native loading frame above. Shallow rows then make room
+        # for E2 from their right, while E1 feeds deep rows from the left.
+        right_channel = geom.gap_x(geom.waste_gap(c))
+        right_seat = right_channel - (w-1) - 6 - 2*w
+        shallow_rows = len(lanes)//2
+        motion = S.host_motion
+        for ln in lanes[:shallow_rows]:
+            host = S.get(ln.name)
+            S.concurrent_host_targets[ln.name] = right_seat - geom.PREFERRED_GAP - host.rect[2]
+        motion.items = [(d, R.go(d, [('x', S.concurrent_host_targets[d.name])])) for d,_ in motion.items]
     for d in roots:d.receiving=False
     S.top_parallel_moves=reagent!='G4'
     import top_mother_timing as timing
@@ -239,20 +251,26 @@ def _deliver(S,reagent,vol,cols,tag,on_before_load=None,on_load=None,controlled=
                       (getattr(q,'native_packet',False) and getattr(q,'port',None)==1 and q.rect[1]<23)
                       for q in S.drops.values()):
                 yield 'wait'
-        yield from R.go(d,[('x',geom.SAFE_X)])
-        if d.rect[1]<geom.SAFE_Y:yield from R.go(d,[('y',geom.SAFE_Y)])
-        yield from R.go(d,[('x',gx),('y',ln.Y0)])
+        from_right = dual_entry and d.port == 2
+        if from_right:
+            assert ln.r <= shallow_rows
+            yield from R.go(d,[('x',right_channel),('y',ln.Y0)])
+        else:
+            yield from R.go(d,[('x',geom.SAFE_X)])
+            if d.rect[1]<geom.SAFE_Y:yield from R.go(d,[('y',geom.SAFE_Y)])
+            yield from R.go(d,[('x',gx),('y',ln.Y0)])
         while S.get(ln.name).rect[0]!=getattr(S,'concurrent_host_targets',{}).get(ln.name,S.get(ln.name).rect[0]):yield 'wait'
         while ln.id in locks:yield 'wait'
         locks[ln.id]=True;host=S.drops.get(f'{tag}{ln.id}')
         if host is None:
-            x=S.get(ln.name).rect[0]-geom.PREFERRED_GAP-w
+            x=right_seat if from_right else S.get(ln.name).rect[0]-geom.PREFERRED_GAP-w
             yield from R.go(d,[('x',x)])
             S.remove(d.name);d.name=f'{tag}{ln.id}';S.add(d)
         else:
             d.allow=(host.name,)
-            yield from R.go(d,[('x',host.rect[0]-w)])
-            yield ('merge_native',(d.rect[0],ln.Y0,w+host.rect[2],h),host.name,d.vol)
+            contact_x = host.rect[0]+host.rect[2] if from_right else host.rect[0]-w
+            yield from R.go(d,[('x',contact_x)])
+            yield ('merge_native',(min(d.rect[0],host.rect[0]),ln.Y0,w+host.rect[2],h),host.name,d.vol)
         locks.pop(ln.id)
     for group_index,family_group in enumerate(groups):
         if not S.nearby_cut_sites and len(family_group)==1:

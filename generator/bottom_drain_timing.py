@@ -244,7 +244,8 @@ def publish(folder,results):
                baseline_native_reproduced=True,identical_split_geometry_volume_and_dwell=True,
                wet_run=False,script_sha256=hashlib.sha256((folder/SCRIPT).read_bytes()).hexdigest())
     (folder/'底边排废计时对照.json').write_text(json.dumps(proof,ensure_ascii=False,indent=2)+'\n')
-    return proof
+    from direct_loading import apply
+    return apply(folder)
 
 
 if __name__=='__main__':
@@ -258,5 +259,6 @@ if __name__=='__main__':
         report=publish(staging,results)
         TEST.mkdir(exist_ok=True)
         for path in staging.iterdir():path.replace(TEST/path.name)
-    print('Main / edge / saved / band saved (s):',report['main_seconds'],report['test_seconds'],
+    print('Main / edge-only / waste saving / band saving (s):',report['main_seconds'],report['original_bottom_drain_seconds'],
           report['saved_seconds'],report['bottom_band_saved_seconds'])
+    print('Full revised schedule (s):',report['test_seconds'])
