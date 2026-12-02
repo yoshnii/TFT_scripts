@@ -166,9 +166,14 @@ def build():
                 saved_s=saved,net_s=before-after,predicted_s=706,captured_c_cuts=cuts,
                 native_sha256=hashlib.sha256(text.encode()).hexdigest(),instrument_run=False)
     print(json.dumps(report,ensure_ascii=False,indent=2))
-    return {SCRIPT:text.encode(),SCRIPT+'.layout':layout.encode(),'main.elab':main.encode(),
+    output={SCRIPT:text.encode(),SCRIPT+'.layout':layout.encode(),'main.elab':main.encode(),
             REPORT:(json.dumps(report,ensure_ascii=False,indent=2)+'\n').encode(),
             **refresh_manual(list(result),load_moves)}
+    from update_waste_inlet_local import transform, current_overview
+    merged=transform(output,6,report)
+    merged[REPORT]=current_overview(6,report,merged,PROJECT)
+    from loading_sections import consolidate
+    return consolidate(merged,6,REPORT)
 
 
 if __name__=='__main__':
@@ -178,8 +183,9 @@ if __name__=='__main__':
     out=build()
     for name,data in out.items():
         path=PROJECT/name
-        if opt.write and name!=REPORT:
-            assert path.read_bytes() in (baseline(name),data),'人工修改冲突：'+name
+        if opt.write and path.exists() and path.read_bytes()!=data:
+            accepted=subprocess.run(['git','show',f'839e0f8:projects/{PROJECT.name}/{name}'],cwd=ROOT,capture_output=True)
+            assert accepted.returncode==0 and path.read_bytes() in (accepted.stdout,baseline(name) if name!=REPORT else accepted.stdout),'人工修改冲突：'+name
         elif not opt.write:
             assert path.read_bytes()==data,name
     if opt.write:

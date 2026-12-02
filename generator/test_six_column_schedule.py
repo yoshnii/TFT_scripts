@@ -4,6 +4,7 @@ import io
 import unittest
 from xml.etree import ElementTree as ET
 
+from loading_sections import GROUPS
 from six_column_schedule import frames, in_well, native, seconds
 from update_six_column_local import FEEDS, PROJECT, SCRIPT, baseline, retime
 
@@ -35,11 +36,14 @@ class PublishedSchedule(unittest.TestCase):
         cls.new={f.get('Name').split()[0]:f for f in cls.after}
 
     def test_full_program_and_layout(self):
-        self.assertEqual(list(self.old),list(self.new))
+        removed={s for group,key in GROUPS for s in group.split() if s!=key}
+        self.assertEqual([s for s in self.old if s not in removed],list(self.new))
         self.assertEqual(len(self.old),61)
-        self.assertEqual((retime(self.before),retime(self.after)),(34750,33982))
-        touched=set(' '.join(FEEDS).split())|{'R05','R06','C05','C06'}
+        self.assertEqual((retime(self.before),retime(self.after)),(34750,33879))
+        touched=set(' '.join(FEEDS).split())|{'R05','R06','C05','C06','B06','B07'}
+        touched.update(s for group,key in GROUPS for s in group.split())
         for k in self.old.keys()-touched:
+            self.old[k].tail=self.new[k].tail=None
             self.assertEqual(ET.tostring(self.old[k]),ET.tostring(self.new[k]),k)
         layout=ET.parse(PROJECT/(SCRIPT+'.layout')).getroot()
         ids=[]
@@ -53,10 +57,11 @@ class PublishedSchedule(unittest.TestCase):
         self.assertEqual(len(ids),len(set(ids)))
 
     def test_feed_and_resident_traces(self):
-        for names in FEEDS:
+        # This bridge keeps the original alignment; A and B now release on waste exit.
+        for names in ('B15 B16 C01 C02',):
             start,work,bridge,delivery=names.split()
             old=[*replay(self.old[bridge]),*replay(self.old[delivery])]
-            new=[*replay(self.new[bridge]),*replay(self.new[delivery])]
+            new=replay(self.new[delivery])
             host=replay(self.old[work])
             actual=replay(self.new[work])
             n=len(old)-len(new)
@@ -92,7 +97,8 @@ class PublishedSchedule(unittest.TestCase):
             for old,new in zip(before,after,strict=True):
                 self.assertEqual(old[4:10] if load else old[5:8],new[4:10] if load else new[5:8])
                 flow=index[new[1]]
-                self.assertEqual(flow[-1].get('ID'),new[3])
+                self.assertIn(new[3],[cmd.get('ID') for cmd in flow])
+                if not load:self.assertEqual(flow[-1].get('ID'),new[3])
                 if not load:self.assertEqual(int(new[4]),len(flow[-1]))
 
 

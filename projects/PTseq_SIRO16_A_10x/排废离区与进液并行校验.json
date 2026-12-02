@@ -1,0 +1,35 @@
+{
+  "source_revision": "839e0f825e9a21fe04491be0675dd39ecf5c3899",
+  "columns": 6,
+  "samples": 16,
+  "before_s": 33982,
+  "after_s": 33881,
+  "saved_s": 101,
+  "stage_savings_s": {
+    "A08": 91,
+    "B08": 8,
+    "B09": 2
+  },
+  "A06": {
+    "exit_s": 478,
+    "retained_ready_s": 478,
+    "first_entry_s": 478,
+    "all_wells_final_frame_s": 1048,
+    "waste_end_s": 562,
+    "prepared_trace_seconds_before_release": 293
+  },
+  "B07": {
+    "exit_s": 14,
+    "barcode_merge_start_s": 14,
+    "barcode_merge_final_frame_s": 19,
+    "ligation_prep_first_move_s": 4,
+    "waste_end_s": 233,
+    "ligation_entry_after_mix_s": 167
+  },
+  "hardware_run": false,
+  "native_sha256": "48b8065a77ac398c9b57cf29b29a5cbc12a3506638906d8a3b3af76ecd2a1311",
+  "timing_origin": "A06起点；B07按原排废指令3019起点（组内第2秒）",
+  "before_loading_consolidation_s": 33881,
+  "loading_consolidation_saved_s": 2,
+  "published_full_s": 33879
+}
