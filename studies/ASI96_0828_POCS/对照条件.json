@@ -1,0 +1,19 @@
+{
+  "comparison_commit": "3533925524ea3c474aa32921d6de301f4ccb302e",
+  "samples": 16,
+  "miniaturization": 10,
+  "reference": "ASI96- 0828.zip / 260828_5and8.elab",
+  "chip_model": "ChipArea_192_256_96_V0.3",
+  "layout_source": "xPeLabTFTSetup_V0.0.0.35.exe / app/ecoliLibCartridges",
+  "layout_sha256": "c343cabb985e7743bfe5d4fe4a52fcc852b13921d39db55a7e01a0cb0dedd93b",
+  "baseline_full_seconds": 29375,
+  "original_heat_schedule_seconds": {
+    "A05": 815,
+    "A10": 9900,
+    "B05": 390,
+    "B13": 750
+  },
+  "original_heat_schedule_total_seconds": 11855,
+  "reference_layout_full_seconds": null,
+  "route_test": "Single rigid packet; integer electrode grid, 4-neighbor moves, 1-cell hole clearance. 4x4 destination is the bottom edge; 5x5 destination is the upper feed band (y=6). Distances exclude other packets, splitting, waiting and hardware latency."
+}
