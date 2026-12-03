@@ -1,0 +1,46 @@
+{
+  "source_commit": "31a282d",
+  "sections": {
+    "A06": {
+      "drops": 32,
+      "volume_uL": 24.0
+    },
+    "R05": {
+      "drops": 64,
+      "volume_uL": 40.0
+    },
+    "R06": {
+      "drops": 64,
+      "volume_uL": 40.0
+    },
+    "R19": {
+      "drops": 64,
+      "volume_uL": 48.0
+    },
+    "B07": {
+      "drops": 16,
+      "volume_uL": 9.6
+    },
+    "C05": {
+      "drops": 64,
+      "volume_uL": 49.28
+    },
+    "C06": {
+      "drops": 64,
+      "volume_uL": 49.28
+    },
+    "C15": {
+      "drops": 64,
+      "volume_uL": 48.0
+    },
+    "C18": {
+      "drops": 64,
+      "volume_uL": 48.0
+    }
+  },
+  "first_contact_row": 186,
+  "next_frame_off": true,
+  "total_seconds": 33489,
+  "hardware_run": false,
+  "script_sha256": "2213547c67124d0e24ca0ce3f95b6c0a2a4dfdb4ae96dc7088a2a5b2e21f61d4"
+}

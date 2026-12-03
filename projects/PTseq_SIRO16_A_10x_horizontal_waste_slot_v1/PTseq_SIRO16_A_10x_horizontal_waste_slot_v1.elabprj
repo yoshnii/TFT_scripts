@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8'?>
+<project Target="PTseq_SIRO16_A_10x_horizontal_waste_slot_v1" ActiveTec="1" Smart8Dir="" Description="六列10倍微缩横向废液槽 V1" Instrument="3" TargetVersion="v0.0.0.1" ChipModel="ChipArea_192_256_96_SIRO_HorizontalWasteSlot_V1" InstrumentName="TFT" DbName="">
+    <file include="main" BuildMd5="" />
+    <file include="PTseq_16_A" BuildMd5="" />
+</project>
