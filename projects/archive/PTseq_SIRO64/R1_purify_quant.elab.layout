@@ -1,0 +1,63 @@
+<Script Name="R1_purify_quant" Version="v0.0.0.1">
+ <Flow Position="35,14" ID="3000" Name="R01 加 G14 磁珠 2.50µL (1:1)" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="3001" Name="[待标定]G14 E3孔→泳道入口 2.50µL" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="3002" Name="合并→5.00µL" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,118.406" ID="3003" Name="R02 往复混匀 室温结合5min" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="3004" Name="往复混匀" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,222.812" ID="3005" Name="R03 移至磁控段 磁铁升起" Type="0" Expandgroup="">
+  <Command Position="0,0" ID="3006" Name="[外部磁控]磁铁升起" Type="2"/>
+  <Command Position="0,30" SequenceTypeId="0" ID="3007" Name="移至磁控段" Type="2" ScriptHead=""/>
+  <Command Position="0,60" ID="3008" Name="磁吸60s" Type="2"/>
+ </Flow>
+ <Flow Position="35,327.218" ID="3009" Name="R04 液相移离磁珠→排废 4.70µL" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="3010" Name="[待标定]液相4.70µL 离珠→列间通道→C孔" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,431.624" ID="3011" Name="R05 磁铁落下 加 G15 洗脱 1.33µL 重悬" Type="0" Expandgroup="">
+  <Command Position="0,0" ID="3012" Name="[外部磁控]磁铁落下" Type="2"/>
+  <Command Position="0,30" SequenceTypeId="0" ID="3013" Name="[待标定]G15 →泳道入口 1.33µL (孔位待定)" Type="2" ScriptHead=""/>
+  <Command Position="0,60" SequenceTypeId="0" ID="3014" Name="洗脱液走到磁珠位" Type="2" ScriptHead=""/>
+  <Command Position="0,90" SequenceTypeId="0" ID="3015" Name="磁珠重悬" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,536.03" ID="3016" Name="R06 磁铁升起 纯化产物移至TEC端" Type="0" Expandgroup="">
+  <Command Position="0,0" ID="3017" Name="[外部磁控]磁铁升起" Type="2"/>
+  <Command Position="0,30" ID="3018" Name="磁吸30s" Type="2"/>
+  <Command Position="0,60" SequenceTypeId="0" ID="3019" Name="纯化产物1.33µL→TEC端" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,640.436" ID="3020" Name="R07 磁铁落下 载液带走磁珠→排废" Type="0" Expandgroup="">
+  <Command Position="0,0" ID="3021" Name="[外部磁控]磁铁落下" Type="2"/>
+  <Command Position="0,30" SequenceTypeId="0" ID="3022" Name="[待标定]载液2.00µL→磁珠位→C孔 (产物停TEC端不动)" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,744.842" ID="3023" Name="Q02 劈出 0.25µL 定量子液滴→右半区" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="3024" Name="劈裂 保留1.08µL/定量0.25µL" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,849.248" ID="3025" Name="Q03 Qubit WS 3.75µL 与定量子液滴合并" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="3026" Name="[待标定]Qubit WS E2孔→泳道入口 3.75µL" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="3027" Name="WS与定量子液滴合并→4.00µL" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,953.654" ID="3028" Name="Q04 定量液右半区混匀" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="3029" Name="往复混匀" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,1058.06" ID="3030" Name="Q05 避光孵育 2min" Type="0" Expandgroup="">
+  <Command Position="0,0" ID="3031" Name="避光孵育120s" Type="2"/>
+ </Flow>
+ <Flow Position="35,1162.47" ID="3032" Name="Q06 定量读数" Type="0" Expandgroup="">
+  <Command Position="0,0" ID="3033" Name="定量读数" Type="2"/>
+ </Flow>
+ <Flow Position="35,1266.87" ID="3034" Name="Q07 定量液→排废 4.00µL" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="3035" Name="[待标定]定量液4.00µL→列间通道→C孔" Type="2" ScriptHead=""/>
+ </Flow>
+ <Arrow EndID="3003" StartID="3000"/>
+ <Arrow EndID="3005" StartID="3003"/>
+ <Arrow EndID="3009" StartID="3005"/>
+ <Arrow EndID="3011" StartID="3009"/>
+ <Arrow EndID="3016" StartID="3011"/>
+ <Arrow EndID="3020" StartID="3016"/>
+ <Arrow EndID="3023" StartID="3020"/>
+ <Arrow EndID="3025" StartID="3023"/>
+ <Arrow EndID="3028" StartID="3025"/>
+ <Arrow EndID="3030" StartID="3028"/>
+ <Arrow EndID="3032" StartID="3030"/>
+ <Arrow EndID="3034" StartID="3032"/>
+</Script>

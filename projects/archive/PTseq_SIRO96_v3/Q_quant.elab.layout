@@ -1,0 +1,43 @@
+<Script Name="Q_quant" Version="v0.0.0.1">
+ <Flow Position="35,14" ID="3000" Name="Q 片上定量 · Q01 劈出定量份" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="3001" Name="文库停排废端 → 劈出定量份 0.30µL (2×3)" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="3002" Name="定量份移到进液侧 (X0+17) 等 WS" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,118.406" ID="3003" Name="Q 片上定量 · Q02 加 Qubit 工作液 3.75µL" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="3004" Name="WS 3.75µL 经空隙送入 A/C/E 列各道" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="3005" Name="WS 3.75µL 经空隙送入 B/D/F 列各道" Type="2" ScriptHead=""/>
+  <Command Position="0,60" SequenceTypeId="0" ID="3006" Name="WS 与定量份合并" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,222.812" ID="3007" Name="Q 片上定量 · Q03 往复混匀" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="3008" Name="往复混匀 (全部液滴带电)" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,327.218" ID="3009" Name="Q 片上定量 · Q04 避光2min → Quant 读数" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="3010" Name="[避光]120s 持续通电" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="3011" Name="[定量]读数期间持续通电 60s" Type="2" ScriptHead=""/>
+  <Command Position="0,60" ID="3012" Name="[定量]Quant 读数 (DS 双链标曲)" Type="2"/>
+ </Flow>
+ <Flow Position="35,431.624" ID="3013" Name="Q 片上定量 · Q05 劈半 · 文库压扁" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="3014" Name="定量滴劈成两个 2.0µL 半份" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="3015" Name="文库压成顶部两行 2×11 (离排废空隙留 2 格)" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,536.03" ID="3016" Name="Q 片上定量 · Q06 半份1 穿过文库 → 排废" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="3017" Name="半份拉成底部两行的 2×21 液指" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="3018" Name="液指穿过文库 B/D/F 列 → 排废空隙 → 底边孔大滴" Type="2" ScriptHead=""/>
+  <Command Position="0,60" SequenceTypeId="0" ID="3019" Name="液指穿过文库 A/C/E 列 → 排废空隙 → 底边孔大滴" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,640.436" ID="3020" Name="Q 片上定量 · Q07 半份2 穿过文库 → 排废" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="3021" Name="半份拉成底部两行的 2×21 液指" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="3022" Name="液指穿过文库 B/D/F 列 → 排废空隙 → 底边孔大滴" Type="2" ScriptHead=""/>
+  <Command Position="0,60" SequenceTypeId="0" ID="3023" Name="液指穿过文库 A/C/E 列 → 排废空隙 → 底边孔抽走" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,744.842" ID="3024" Name="Q 片上定量 · Q08 文库复原 → 回 TEC 端" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="3025" Name="文库 2×11 → 4×6 → TEC 端" Type="2" ScriptHead=""/>
+ </Flow>
+ <Arrow EndID="3003" StartID="3000"/>
+ <Arrow EndID="3007" StartID="3003"/>
+ <Arrow EndID="3009" StartID="3007"/>
+ <Arrow EndID="3013" StartID="3009"/>
+ <Arrow EndID="3016" StartID="3013"/>
+ <Arrow EndID="3020" StartID="3016"/>
+ <Arrow EndID="3024" StartID="3020"/>
+</Script>

@@ -1,0 +1,7 @@
+<Script Name="orient" Version="v0.0.0.1">
+ <Flow Position="35,14" ID="100" Name="方向测试" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="101" Name="A1_TEC端(左上角)" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="102" Name="A1_磁铁位" Type="2" ScriptHead=""/>
+  <Command Position="0,60" SequenceTypeId="0" ID="103" Name="F16_TEC端(右下角)" Type="2" ScriptHead=""/>
+ </Flow>
+</Script>

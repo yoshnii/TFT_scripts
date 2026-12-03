@@ -1,0 +1,43 @@
+<Script Name="C_purify2" Version="v0.0.0.1">
+ <Flow Position="35,14" ID="7000" Name="C01 加 G16 磁珠(0.4×) 1.40µL" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="7001" Name="[待标定]G16 E4孔→泳道入口 1.40µL" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="7002" Name="合并→4.90µL" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,118.406" ID="7003" Name="C02 往复混匀 室温孵育3min" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="7004" Name="往复混匀" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,222.812" ID="7005" Name="C03 移至磁控段 磁铁升起" Type="0" Expandgroup="">
+  <Command Position="0,0" ID="7006" Name="[外部磁控]磁铁升起" Type="2"/>
+  <Command Position="0,30" SequenceTypeId="0" ID="7007" Name="移至磁控段" Type="2" ScriptHead=""/>
+  <Command Position="0,60" ID="7008" Name="磁吸60s" Type="2"/>
+ </Flow>
+ <Flow Position="35,327.218" ID="7009" Name="C04 液相移离磁珠→排废 4.60µL" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="7010" Name="[待标定]液相4.60µL 离珠→列间通道→C孔" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,431.624" ID="7011" Name="C05 磁铁落下 加 G18 洗脱 1.67µL 重悬" Type="0" Expandgroup="">
+  <Command Position="0,0" ID="7012" Name="[外部磁控]磁铁落下" Type="2"/>
+  <Command Position="0,30" SequenceTypeId="0" ID="7013" Name="[待标定]G18 A1孔→泳道入口 1.67µL" Type="2" ScriptHead=""/>
+  <Command Position="0,60" SequenceTypeId="0" ID="7014" Name="洗脱液走到磁珠位" Type="2" ScriptHead=""/>
+  <Command Position="0,90" SequenceTypeId="0" ID="7015" Name="磁珠重悬" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,536.03" ID="7016" Name="C06 磁铁升起 成品文库移至TEC端" Type="0" Expandgroup="">
+  <Command Position="0,0" ID="7017" Name="[外部磁控]磁铁升起" Type="2"/>
+  <Command Position="0,30" ID="7018" Name="磁吸30s" Type="2"/>
+  <Command Position="0,60" SequenceTypeId="0" ID="7019" Name="成品1.50µL→TEC端 (取18/20当量)" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,640.436" ID="7020" Name="C07 磁铁落下 载液带走磁珠→排废" Type="0" Expandgroup="">
+  <Command Position="0,0" ID="7021" Name="[外部磁控]磁铁落下" Type="2"/>
+  <Command Position="0,30" SequenceTypeId="0" ID="7022" Name="[待标定]载液2.00µL→磁珠位→C孔 (成品停TEC端不动)" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,744.842" ID="7023" Name="C08 成品就位 S孔下待取" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="7024" Name="成品移至S孔下" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="7025" Name="成品1.50µL 停于S孔下 (离片pooling)" Type="2" ScriptHead=""/>
+ </Flow>
+ <Arrow EndID="7003" StartID="7000"/>
+ <Arrow EndID="7005" StartID="7003"/>
+ <Arrow EndID="7009" StartID="7005"/>
+ <Arrow EndID="7011" StartID="7009"/>
+ <Arrow EndID="7016" StartID="7011"/>
+ <Arrow EndID="7020" StartID="7016"/>
+ <Arrow EndID="7023" StartID="7020"/>
+</Script>

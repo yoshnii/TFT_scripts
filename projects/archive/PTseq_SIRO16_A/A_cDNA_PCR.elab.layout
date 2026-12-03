@@ -1,0 +1,72 @@
+<Script Name="A_cDNA_PCR" Version="v0.0.0.1">
+ <Flow Position="35,14" ID="1000" Name="A01 上样 1.60µL 提取核酸 (S 孔方框承接)" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="1001" Name="S 孔方框通电 60s 等分注 → 液滴成形" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,118.406" ID="1002" Name="A02 加 G4/PureScript III Supermix 0.40µL" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="1003" Name="常驻液滴让开进液端" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="1004" Name="G4 0.40µL 顶部拆成液珠 → 经空隙逐道送入 A/C/E 列" Type="2" ScriptHead=""/>
+  <Command Position="0,60" SequenceTypeId="0" ID="1005" Name="G4 与各道液滴合并" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,222.812" ID="1006" Name="A03 液滴停 TEC 区 · 往复混匀" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="1007" Name="液滴停 TEC 区 (对齐加热区)" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,327.218" ID="1008" Name="A03 往复混匀" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="1009" Name="往复混匀 (全部液滴带电)" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,431.624" ID="1010" Name="A04 cDNA合成 37℃10min→85℃5s→4℃ [热盖105℃]" Type="0" Expandgroup="">
+  <Command Position="0,0" ID="1011" Name="Heater1_37℃" Type="2"/>
+  <Command Position="0,30" ID="1012" Name="Heater1_37℃_600s" Type="2"/>
+  <Command Position="0,60" ID="1013" Name="Heater1_85℃" Type="2"/>
+  <Command Position="0,90" ID="1014" Name="Heater1_85℃_5s" Type="2"/>
+  <Command Position="0,120" ID="1015" Name="Heater1_4℃" Type="2"/>
+  <Command Position="0,150" ID="1016" Name="Heater1_4℃_30s" Type="2"/>
+  <Command Position="0,180" SequenceTypeId="0" ID="1017" Name="液滴持续通电保持 (循环至温控结束)" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,536.03" ID="1018" Name="A05 劈裂 留25%(0.50µL) 弃1.50µL" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="1019" Name="劈裂: 保留 0.50µL" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="1020" Name="cDNA 弃液 1.50µL 切成小块 → 依次出空隙 → 底边孔大滴 → 抽走" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,640.436" ID="1021" Name="A06 加靶向扩增反应液 2.00µL (VAHTS mix, 台面预混)" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="1022" Name="常驻液滴让开进液端" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="1023" Name="AMP 2.00µL 顶部拆成液珠 → 经空隙逐道送入 A/C/E 列" Type="2" ScriptHead=""/>
+  <Command Position="0,60" SequenceTypeId="0" ID="1024" Name="AMP 与各道液滴合并" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,744.842" ID="1025" Name="A07 液滴停 TEC 区" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="1026" Name="液滴停 TEC 区 (对齐加热区)" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,849.248" ID="1027" Name="A07 往复混匀" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="1028" Name="往复混匀 (全部液滴带电)" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,953.654" ID="1029" Name="A08 预变性 95℃3min [热盖105℃]" Type="0" Expandgroup="">
+  <Command Position="0,0" ID="1030" Name="Heater1_95℃" Type="2"/>
+  <Command Position="0,30" ID="1031" Name="Heater1_95℃_180s" Type="2"/>
+  <Command Position="0,60" SequenceTypeId="0" ID="1032" Name="液滴持续通电保持 (循环至温控结束)" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,1058.06" ID="1033" Name="A09 循环 95℃30s/60℃60s/72℃45s ×30 [热盖105℃]" Type="0" Expandgroup="">
+  <Command Position="0,0" ID="1034" Name="Heater1_95℃" Type="2"/>
+  <Command Position="0,30" ID="1035" Name="Heater1_95℃_30s" Type="2"/>
+  <Command Position="0,60" ID="1036" Name="Heater1_60℃" Type="2"/>
+  <Command Position="0,90" ID="1037" Name="Heater1_60℃_60s" Type="2"/>
+  <Command Position="0,120" ID="1038" Name="Heater1_72℃" Type="2"/>
+  <Command Position="0,150" ID="1039" Name="Heater1_72℃_45s" Type="2"/>
+  <Command Position="0,180" SequenceTypeId="0" ID="1040" Name="液滴持续通电保持 (循环至温控结束)" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,1162.47" ID="1041" Name="A10 终延伸 72℃1min→4℃ [热盖105℃]" Type="0" Expandgroup="">
+  <Command Position="0,0" ID="1042" Name="Heater1_72℃" Type="2"/>
+  <Command Position="0,30" ID="1043" Name="Heater1_72℃_60s" Type="2"/>
+  <Command Position="0,60" ID="1044" Name="Heater1_4℃" Type="2"/>
+  <Command Position="0,90" ID="1045" Name="Heater1_4℃_30s" Type="2"/>
+  <Command Position="0,120" SequenceTypeId="0" ID="1046" Name="液滴持续通电保持 (循环至温控结束)" Type="2" ScriptHead=""/>
+ </Flow>
+ <Arrow EndID="1002" StartID="1000"/>
+ <Arrow EndID="1006" StartID="1002"/>
+ <Arrow EndID="1008" StartID="1006"/>
+ <Arrow EndID="1010" StartID="1008"/>
+ <Arrow EndID="1018" StartID="1010"/>
+ <Arrow EndID="1021" StartID="1018"/>
+ <Arrow EndID="1025" StartID="1021"/>
+ <Arrow EndID="1027" StartID="1025"/>
+ <Arrow EndID="1029" StartID="1027"/>
+ <Arrow EndID="1033" StartID="1029"/>
+ <Arrow EndID="1041" StartID="1033"/>
+</Script>

@@ -1,0 +1,31 @@
+<Script Name="R1_purify" Version="v0.0.0.1">
+ <Flow Position="35,14" ID="2000" Name="R01 加 En-Beads 2.50µL (1:1)" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="2001" Name="常驻液滴让开进液端" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="2002" Name="G14 2.50µL 顶部拆成液珠 → 经空隙逐道送入 A/C/E 列" Type="2" ScriptHead=""/>
+  <Command Position="0,60" SequenceTypeId="0" ID="2003" Name="G14 与各道液滴合并" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,118.406" ID="2004" Name="R02-R03 混匀结合5min → 移至磁铁 → 磁吸" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="2005" Name="液滴停 TEC 区" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="2006" Name="往复混匀 (结合)" Type="2" ScriptHead=""/>
+  <Command Position="0,60" SequenceTypeId="0" ID="2007" Name="移至磁铁位并拉长" Type="2" ScriptHead=""/>
+  <Command Position="0,90" SequenceTypeId="0" ID="2008" Name="[外部磁控]磁铁升起 捕获 60s 持续通电" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,222.812" ID="2009" Name="R04 弃上清 (PEG/盐)" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="2010" Name="分离 → 移液 → 排废: 磁珠团按住, 液相每次切下 4 格宽一块出空隙, 剩余液相右滑补位, 直到只剩磁珠团" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,327.218" ID="2011" Name="R05 洗脱 → 产物移至 S 孔下 (下片手工均一化) · 送入洗脱液" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="2012" Name="G15 2.50µL 顶部拆成液珠 → 经空隙逐道送入 A/C/E 列" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="2013" Name="G15 与各道液滴合并" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,431.624" ID="2014" Name="R05 洗脱 → 产物移至 S 孔下 (下片手工均一化)" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="2015" Name="[外部磁控]磁铁落下 · 重悬往复" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="2016" Name="[外部磁控]磁铁升起 30s 持续通电" Type="2" ScriptHead=""/>
+  <Command Position="0,60" SequenceTypeId="0" ID="2017" Name="等体积切开: 产物左挪、磁珠团回磁铁中心" Type="2" ScriptHead=""/>
+  <Command Position="0,90" SequenceTypeId="0" ID="2018" Name="[外部磁控]磁铁落下 · 磁珠团 → 出空隙 → 底边孔抽走" Type="2" ScriptHead=""/>
+  <Command Position="0,120" SequenceTypeId="0" ID="2019" Name="产物移至 S 孔下、持续通电 (待下片抽走)" Type="2" ScriptHead=""/>
+ </Flow>
+ <Arrow EndID="2004" StartID="2000"/>
+ <Arrow EndID="2009" StartID="2004"/>
+ <Arrow EndID="2011" StartID="2009"/>
+ <Arrow EndID="2014" StartID="2011"/>
+</Script>

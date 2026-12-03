@@ -1,0 +1,51 @@
+<Script Name="A_cDNA_PCR" Version="v0.0.0.1">
+ <Flow Position="35,14" ID="1000" Name="A01 上样 1.60µL" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="1001" Name="[待标定]样本 S孔→TEC端 1.60µL" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,118.406" ID="1002" Name="A02 加 G4 cDNA合成反应液 0.40µL" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="1003" Name="[待标定]G4 E1孔→泳道入口 0.40µL" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="1004" Name="合并→2.00µL" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,222.812" ID="1005" Name="A03 往复混匀" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="1006" Name="往复混匀" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,327.218" ID="1007" Name="A04 cDNA合成 37℃10min→85℃5s→4℃ [外部温控]" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="1008" Name="液滴停TEC区" Type="2" ScriptHead=""/>
+  <Command Position="0,30" ID="1009" Name="[外部温控]37℃ 600s" Type="2"/>
+  <Command Position="0,60" ID="1010" Name="[外部温控]85℃ 5s" Type="2"/>
+ </Flow>
+ <Flow Position="35,431.624" ID="1011" Name="A05 劈裂 留25%(0.50µL) 弃1.50µL" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="1012" Name="劈裂 保留0.50µL/分离1.50µL" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="1013" Name="[待标定]1.50µL→列间废液通道→C孔" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,536.03" ID="1014" Name="A06 加靶向扩增反应液 2.00µL(台面预混)" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="1015" Name="[待标定]扩增mix E2孔→泳道入口 2.00µL" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="1016" Name="合并→2.50µL" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,640.436" ID="1017" Name="A07 往复混匀" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="1018" Name="往复混匀" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,744.842" ID="1019" Name="A08 预变性 95℃3min [外部温控]" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="1020" Name="液滴停TEC区" Type="2" ScriptHead=""/>
+  <Command Position="0,30" ID="1021" Name="[外部温控]95℃ 180s" Type="2"/>
+ </Flow>
+ <Flow Position="35,849.248" ID="1022" Name="A09 循环 95℃30s/60℃60s/72℃45s ×30 [外部温控]" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="1023" Name="液滴停TEC区" Type="2" ScriptHead=""/>
+  <Command Position="0,30" ID="1024" Name="[外部温控]95℃ 30s" Type="2"/>
+  <Command Position="0,60" ID="1025" Name="[外部温控]60℃ 60s" Type="2"/>
+  <Command Position="0,90" ID="1026" Name="[外部温控]72℃ 45s" Type="2"/>
+ </Flow>
+ <Flow Position="35,953.654" ID="1027" Name="A10 终延伸 72℃1min→4℃ 关温控 [外部温控]" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="1028" Name="液滴停TEC区" Type="2" ScriptHead=""/>
+  <Command Position="0,30" ID="1029" Name="[外部温控]72℃ 60s" Type="2"/>
+ </Flow>
+ <Arrow EndID="1002" StartID="1000"/>
+ <Arrow EndID="1005" StartID="1002"/>
+ <Arrow EndID="1007" StartID="1005"/>
+ <Arrow EndID="1011" StartID="1007"/>
+ <Arrow EndID="1014" StartID="1011"/>
+ <Arrow EndID="1017" StartID="1014"/>
+ <Arrow EndID="1019" StartID="1017"/>
+ <Arrow EndID="1022" StartID="1019"/>
+ <Arrow EndID="1027" StartID="1022"/>
+</Script>

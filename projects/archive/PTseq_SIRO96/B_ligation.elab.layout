@@ -1,0 +1,43 @@
+<Script Name="B_ligation" Version="v0.0.0.1">
+ <Flow Position="35,14" ID="5000" Name="B02 加 G8 极速末端修复预混液 0.58µL" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="5001" Name="[待标定]G8 A2孔→泳道入口 0.58µL" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="5002" Name="合并→1.66µL" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,118.406" ID="5003" Name="B03 往复混匀" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="5004" Name="往复混匀" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,222.812" ID="5005" Name="B04 末端修复加A 37℃4min→4℃ [外部温控]" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="5006" Name="液滴停TEC区" Type="2" ScriptHead=""/>
+  <Command Position="0,30" ID="5007" Name="[外部温控]37℃ 240s" Type="2"/>
+ </Flow>
+ <Flow Position="35,327.218" ID="5008" Name="B05 加 G11 条形码接头 0.50µL (本道B孔)" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="5009" Name="[待标定]G11 本道B孔→泳道 0.50µL" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="5010" Name="合并→2.16µL" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,431.624" ID="5011" Name="B06 往复混匀" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="5012" Name="往复混匀" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,536.03" ID="5013" Name="B07 加连接反应液 1.17µL(台面预混)" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="5014" Name="[待标定]连接mix →泳道入口 1.17µL (孔位待定)" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="5015" Name="合并→3.33µL" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,640.436" ID="5016" Name="B08 往复混匀" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="5017" Name="往复混匀" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,744.842" ID="5018" Name="B09 连接反应 25℃10min 关温控 [外部温控]" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="5019" Name="液滴停TEC区" Type="2" ScriptHead=""/>
+  <Command Position="0,30" ID="5020" Name="[外部温控]25℃ 600s" Type="2"/>
+ </Flow>
+ <Flow Position="35,849.248" ID="5021" Name="B10 加 G12 终止液 0.17µL" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="5022" Name="[待标定]G12 A4孔→泳道入口 0.17µL" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="5023" Name="合并→3.50µL" Type="2" ScriptHead=""/>
+ </Flow>
+ <Arrow EndID="5003" StartID="5000"/>
+ <Arrow EndID="5005" StartID="5003"/>
+ <Arrow EndID="5008" StartID="5005"/>
+ <Arrow EndID="5011" StartID="5008"/>
+ <Arrow EndID="5013" StartID="5011"/>
+ <Arrow EndID="5016" StartID="5013"/>
+ <Arrow EndID="5018" StartID="5016"/>
+ <Arrow EndID="5021" StartID="5018"/>
+</Script>

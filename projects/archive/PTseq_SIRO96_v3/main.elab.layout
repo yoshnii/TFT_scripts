@@ -1,0 +1,7 @@
+<Script Name="main" Version="v0.0.0.1">
+ <Flow Type="1" Position="74,45" Name="A_cDNA_PCR" ID="1"/>
+ <Flow Type="1" Position="74,145" Name="R1_purify" ID="2"/>
+ <Flow Type="1" Position="74,245" Name="Q_quant" ID="3"/>
+ <Flow Type="1" Position="74,345" Name="B_ligation" ID="4"/>
+ <Flow Type="1" Position="74,445" Name="C_purify2" ID="5"/>
+</Script>

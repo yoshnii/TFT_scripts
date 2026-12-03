@@ -1,0 +1,64 @@
+<Script Name="B_ligation" Version="v0.0.0.1">
+ <Flow Position="35,14" ID="3000" Name="B01 加回均一化产物 1.30µL (S 孔方框承接; ~2.1ng/道)" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="3001" Name="S 孔方框通电 60s 等分注 → 液滴成形" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,118.406" ID="3002" Name="B02 加 Rapid End Repair ReadyMix 0.70µL" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="3003" Name="常驻液滴让开进液端" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="3004" Name="G8 0.70µL 顶部拆成液珠 → 经空隙逐道送入 A/C/E 列" Type="2" ScriptHead=""/>
+  <Command Position="0,60" SequenceTypeId="0" ID="3005" Name="G8 与各道液滴合并" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,222.812" ID="3006" Name="B03 液滴停 TEC 区" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="3007" Name="液滴停 TEC 区 (对齐加热区)" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,327.218" ID="3008" Name="B03 往复混匀" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="3009" Name="往复混匀 (全部液滴带电)" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,431.624" ID="3010" Name="B04 末端修复加A 37℃4min→4℃ [热盖105℃]" Type="0" Expandgroup="">
+  <Command Position="0,0" ID="3011" Name="Heater1_37℃" Type="2"/>
+  <Command Position="0,30" ID="3012" Name="Heater1_37℃_240s" Type="2"/>
+  <Command Position="0,60" ID="3013" Name="Heater1_4℃" Type="2"/>
+  <Command Position="0,90" ID="3014" Name="Heater1_4℃_30s" Type="2"/>
+  <Command Position="0,120" SequenceTypeId="0" ID="3015" Name="液滴持续通电保持 (循环至温控结束)" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,536.03" ID="3016" Name="B05 加 G11 条形码接头 0.60µL (本道 B 孔, 2+4版)" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="3017" Name="B 孔方框通电 60s 等分注 → 液滴成形" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="3018" Name="条形码接头(2µL G11+4µL G15)与各道液滴合并" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,640.436" ID="3019" Name="B06 往复混匀" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="3020" Name="往复混匀 (全部液滴带电)" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,744.842" ID="3021" Name="B07 加连接反应液 1.40µL (缓冲10+酶4, 台面预混)" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="3022" Name="常驻液滴让开进液端" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="3023" Name="LIG 1.40µL 顶部拆成液珠 → 经空隙逐道送入 A/C/E 列" Type="2" ScriptHead=""/>
+  <Command Position="0,60" SequenceTypeId="0" ID="3024" Name="LIG 与各道液滴合并" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,849.248" ID="3025" Name="B08 液滴停 TEC 区" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="3026" Name="液滴停 TEC 区 (对齐加热区)" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,953.654" ID="3027" Name="B08 往复混匀" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="3028" Name="往复混匀 (全部液滴带电)" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,1058.06" ID="3029" Name="B09 连接反应 25℃10min→4℃ [热盖75℃]" Type="0" Expandgroup="">
+  <Command Position="0,0" ID="3030" Name="Heater1_25℃" Type="2"/>
+  <Command Position="0,30" ID="3031" Name="Heater1_25℃_600s" Type="2"/>
+  <Command Position="0,60" ID="3032" Name="Heater1_4℃" Type="2"/>
+  <Command Position="0,90" ID="3033" Name="Heater1_4℃_30s" Type="2"/>
+  <Command Position="0,120" SequenceTypeId="0" ID="3034" Name="液滴持续通电保持 (循环至温控结束)" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,1162.47" ID="3035" Name="B10 加 EDTA 终止 0.20µL" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="3036" Name="常驻液滴让开进液端" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="3037" Name="G12 0.20µL 顶部拆成液珠 → 经空隙逐道送入 A/C/E 列" Type="2" ScriptHead=""/>
+  <Command Position="0,60" SequenceTypeId="0" ID="3038" Name="G12 与各道液滴合并" Type="2" ScriptHead=""/>
+ </Flow>
+ <Arrow EndID="3002" StartID="3000"/>
+ <Arrow EndID="3006" StartID="3002"/>
+ <Arrow EndID="3008" StartID="3006"/>
+ <Arrow EndID="3010" StartID="3008"/>
+ <Arrow EndID="3016" StartID="3010"/>
+ <Arrow EndID="3019" StartID="3016"/>
+ <Arrow EndID="3021" StartID="3019"/>
+ <Arrow EndID="3025" StartID="3021"/>
+ <Arrow EndID="3027" StartID="3025"/>
+ <Arrow EndID="3029" StartID="3027"/>
+ <Arrow EndID="3035" StartID="3029"/>
+</Script>

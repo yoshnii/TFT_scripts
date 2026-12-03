@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project Target="PTseq_SIRO96_v3" ActiveTec="1" Smart8Dir="" Description="" Instrument="3" TargetVersion="v0.0.0.1" ChipModel="ChipArea_192_256_96_SIRO" InstrumentName="TFT" DbName="">
+    <file include="main" BuildMd5=""/>
+    <file include="A_cDNA_PCR" BuildMd5=""/>
+    <file include="R1_purify" BuildMd5=""/>
+    <file include="Q_quant" BuildMd5=""/>
+    <file include="B_ligation" BuildMd5=""/>
+    <file include="C_purify2" BuildMd5=""/>
+</project>

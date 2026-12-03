@@ -1,0 +1,13 @@
+<Script Name="orient" Version="v0.0.0" Type="3" ChipsetType="ChipArea_192_256_96_SIRO" ActiveTec="1">
+  <Flow ID="100" Name="方向测试" Repeats="1" Timeout="3">
+    <Command ID="101" Name="A1_TEC端(左上角)" PreTask="-1,UnTask" Component="HighVoltage" Action="CMD_SCRIPTCYCLE" Params="SCRIPTCYCLE_FALSE" Timeout="1" Path="" ScriptContent="0">
+      <RelayItem ItemID="1" RelayCode="(27,10)(6,8)" Duration="1000" WaveForm="0" Freq="20" Amp="55" />
+    </Command>
+    <Command ID="102" Name="A1_磁铁位" PreTask="101,FS" Component="HighVoltage" Action="CMD_SCRIPTCYCLE" Params="SCRIPTCYCLE_FALSE" Timeout="1" Path="" ScriptContent="0">
+      <RelayItem ItemID="1" RelayCode="(27,35)(6,4)" Duration="1000" WaveForm="0" Freq="20" Amp="55" />
+    </Command>
+    <Command ID="103" Name="F16_TEC端(右下角)" PreTask="102,FS" Component="HighVoltage" Action="CMD_SCRIPTCYCLE" Params="SCRIPTCYCLE_FALSE" Timeout="1" Path="" ScriptContent="0">
+      <RelayItem ItemID="1" RelayCode="(162,210)(6,8)" Duration="1000" WaveForm="0" Freq="20" Amp="55" />
+    </Command>
+  </Flow>
+</Script>

@@ -1,0 +1,30 @@
+<Script Name="C_purify2" Version="v0.0.0.1">
+ <Flow Position="35,14" ID="4000" Name="C01 加磁珠(0.4×) 1.70µL" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="4001" Name="G16 1.70µL 顶部拆成液珠 → 经空隙逐道送入 A/C/E 列" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="4002" Name="G16 与各道液滴合并" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,118.406" ID="4003" Name="C02-C03 混匀孵育3min → 移至磁铁 → 磁吸" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="4004" Name="液滴停 TEC 区" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="4005" Name="往复混匀 (结合)" Type="2" ScriptHead=""/>
+  <Command Position="0,60" SequenceTypeId="0" ID="4006" Name="移至磁铁位并拉长" Type="2" ScriptHead=""/>
+  <Command Position="0,90" SequenceTypeId="0" ID="4007" Name="[外部磁控]磁铁升起 捕获 60s 持续通电" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,222.812" ID="4008" Name="C04 弃上清" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="4009" Name="分离 → 移液 → 排废: 磁珠团按住, 液相每次切下 4 格宽一块出空隙, 剩余液相右滑补位, 直到只剩磁珠团" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,327.218" ID="4010" Name="C05 洗脱 → 成品移至 S 孔下 (下片汇聚 pooling) · 送入洗脱液" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="4011" Name="G18 2.00µL 顶部拆成液珠 → 经空隙逐道送入 A/C/E 列" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="4012" Name="G18 与各道液滴合并" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,431.624" ID="4013" Name="C05 洗脱 → 成品移至 S 孔下 (下片汇聚 pooling)" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="4014" Name="[外部磁控]磁铁落下 · 重悬往复" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="4015" Name="[外部磁控]磁铁升起 30s 持续通电" Type="2" ScriptHead=""/>
+  <Command Position="0,60" SequenceTypeId="0" ID="4016" Name="等体积切开: 产物左挪、磁珠团回磁铁中心" Type="2" ScriptHead=""/>
+  <Command Position="0,90" SequenceTypeId="0" ID="4017" Name="[外部磁控]磁铁落下 · 磁珠团 → 出空隙 → 底边孔抽走" Type="2" ScriptHead=""/>
+  <Command Position="0,120" SequenceTypeId="0" ID="4018" Name="产物移至 S 孔下、持续通电 (待下片抽走)" Type="2" ScriptHead=""/>
+ </Flow>
+ <Arrow EndID="4003" StartID="4000"/>
+ <Arrow EndID="4008" StartID="4003"/>
+ <Arrow EndID="4010" StartID="4008"/>
+ <Arrow EndID="4013" StartID="4010"/>
+</Script>

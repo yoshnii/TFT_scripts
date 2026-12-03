@@ -1,0 +1,7 @@
+<Script Name="main" Version="v0.0.0" Type="3" ChipsetType="ChipArea_192_256_96_SIRO" ActiveTec="1">
+    <Flow ID="1" Name="A_cDNA_PCR" Include="A_cDNA_PCR.elab" Repeats="1" Timeout="7277" />
+    <Flow ID="2" Name="R1_purify" Include="R1_purify.elab" Repeats="1" Timeout="3668" />
+    <Flow ID="3" Name="Q_quant" Include="Q_quant.elab" Repeats="1" Timeout="3499" />
+    <Flow ID="4" Name="B_ligation" Include="B_ligation.elab" Repeats="1" Timeout="2990" />
+    <Flow ID="5" Name="C_purify2" Include="C_purify2.elab" Repeats="1" Timeout="3473" />
+</Script>

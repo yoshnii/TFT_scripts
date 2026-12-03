@@ -1,0 +1,60 @@
+<Script Name="A_cDNA_PCR" Version="v0.0.0.1">
+ <Flow Position="35,14" ID="1000" Name="A01 上样 1.60µL (S 孔切线块承接)" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="1001" Name="S 孔切线块通电 60s 等待分注 → 液滴成形" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,118.406" ID="1002" Name="A02 加 G4 cDNA合成反应液 0.40µL" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="1003" Name="常驻液滴让开进液端" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="1004" Name="G4 0.40µL 经空隙送入 A/C/E 列各道" Type="2" ScriptHead=""/>
+  <Command Position="0,60" SequenceTypeId="0" ID="1005" Name="G4 0.40µL 经空隙送入 B/D/F 列各道" Type="2" ScriptHead=""/>
+  <Command Position="0,90" SequenceTypeId="0" ID="1006" Name="G4 与各道液滴合并" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,222.812" ID="1007" Name="A03 液滴停 TEC 区 · 往复混匀" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="1008" Name="液滴停 TEC 区" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,327.218" ID="1009" Name="A03 往复混匀" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="1010" Name="往复混匀 (全部液滴带电)" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,431.624" ID="1011" Name="A04 cDNA合成 37℃10min→85℃5s→4℃" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="1012" Name="[外部温控]37℃ 600s 持续通电" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="1013" Name="[外部温控]85℃ 5s 持续通电" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,536.03" ID="1014" Name="A05 劈裂 留25%(0.50µL) 弃1.50µL" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="1015" Name="劈裂: 保留 0.50µL" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="1016" Name="cDNA 弃液 1.50µL B/D/F 列 → 空隙 → 底边孔大滴" Type="2" ScriptHead=""/>
+  <Command Position="0,60" SequenceTypeId="0" ID="1017" Name="cDNA 弃液 1.50µL A/C/E 列 → 空隙 → 底边孔抽走" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,640.436" ID="1018" Name="A06 加靶向扩增反应液 2.00µL(台面预混)" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="1019" Name="常驻液滴让开进液端" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="1020" Name="AMP 2.00µL 经空隙送入 A/C/E 列各道" Type="2" ScriptHead=""/>
+  <Command Position="0,60" SequenceTypeId="0" ID="1021" Name="AMP 2.00µL 经空隙送入 B/D/F 列各道" Type="2" ScriptHead=""/>
+  <Command Position="0,90" SequenceTypeId="0" ID="1022" Name="AMP 与各道液滴合并" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,744.842" ID="1023" Name="A07 液滴停 TEC 区" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="1024" Name="液滴停 TEC 区" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,849.248" ID="1025" Name="A07 往复混匀" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="1026" Name="往复混匀 (全部液滴带电)" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,953.654" ID="1027" Name="A08 预变性 95℃3min" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="1028" Name="[外部温控]95℃ 180s 持续通电" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,1058.06" ID="1029" Name="A09 循环 95℃30s/60℃60s/72℃45s ×30" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="1030" Name="[外部温控]95℃ 30s 持续通电" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="1031" Name="[外部温控]60℃ 60s 持续通电" Type="2" ScriptHead=""/>
+  <Command Position="0,60" SequenceTypeId="0" ID="1032" Name="[外部温控]72℃ 45s 持续通电" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,1162.47" ID="1033" Name="A10 终延伸 72℃1min→4℃" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="1034" Name="[外部温控]72℃ 60s 持续通电" Type="2" ScriptHead=""/>
+ </Flow>
+ <Arrow EndID="1002" StartID="1000"/>
+ <Arrow EndID="1007" StartID="1002"/>
+ <Arrow EndID="1009" StartID="1007"/>
+ <Arrow EndID="1011" StartID="1009"/>
+ <Arrow EndID="1014" StartID="1011"/>
+ <Arrow EndID="1018" StartID="1014"/>
+ <Arrow EndID="1023" StartID="1018"/>
+ <Arrow EndID="1025" StartID="1023"/>
+ <Arrow EndID="1027" StartID="1025"/>
+ <Arrow EndID="1029" StartID="1027"/>
+ <Arrow EndID="1033" StartID="1029"/>
+</Script>

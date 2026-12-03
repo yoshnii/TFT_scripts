@@ -1,0 +1,55 @@
+<Script Name="B_ligation" Version="v0.0.0.1">
+ <Flow Position="35,14" ID="4000" Name="B02 加 G8 极速末端修复预混液 0.58µL" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="4001" Name="常驻液滴让开进液端" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="4002" Name="G8 0.58µL 经空隙送入 A/C/E 列各道" Type="2" ScriptHead=""/>
+  <Command Position="0,60" SequenceTypeId="0" ID="4003" Name="G8 0.58µL 经空隙送入 B/D/F 列各道" Type="2" ScriptHead=""/>
+  <Command Position="0,90" SequenceTypeId="0" ID="4004" Name="G8 与各道液滴合并" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,118.406" ID="4005" Name="B03 液滴停 TEC 区" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="4006" Name="液滴停 TEC 区" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,222.812" ID="4007" Name="B03 往复混匀" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="4008" Name="往复混匀 (全部液滴带电)" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,327.218" ID="4009" Name="B04 末端修复加A 37℃4min→4℃" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="4010" Name="[外部温控]37℃ 240s 持续通电" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,431.624" ID="4011" Name="B05 加 G11 条形码接头 0.50µL (本道 B 孔)" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="4012" Name="B 孔切线块通电 60s 等待分注 → 液滴成形" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="4013" Name="条形码接头与各道液滴合并" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,536.03" ID="4014" Name="B06 往复混匀" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="4015" Name="往复混匀 (全部液滴带电)" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,640.436" ID="4016" Name="B07 加连接反应液 1.17µL(台面预混)" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="4017" Name="常驻液滴让开进液端" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="4018" Name="LIG 1.17µL 经空隙送入 A/C/E 列各道" Type="2" ScriptHead=""/>
+  <Command Position="0,60" SequenceTypeId="0" ID="4019" Name="LIG 1.17µL 经空隙送入 B/D/F 列各道" Type="2" ScriptHead=""/>
+  <Command Position="0,90" SequenceTypeId="0" ID="4020" Name="LIG 与各道液滴合并" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,744.842" ID="4021" Name="B08 液滴停 TEC 区" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="4022" Name="液滴停 TEC 区" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,849.248" ID="4023" Name="B08 往复混匀" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="4024" Name="往复混匀 (全部液滴带电)" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,953.654" ID="4025" Name="B09 连接反应 25℃10min" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="4026" Name="[外部温控]25℃ 600s 持续通电" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,1058.06" ID="4027" Name="B10 加 G12 终止液 0.17µL" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="4028" Name="常驻液滴让开进液端" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="4029" Name="G12 0.17µL 经空隙送入 A/C/E 列各道" Type="2" ScriptHead=""/>
+  <Command Position="0,60" SequenceTypeId="0" ID="4030" Name="G12 0.17µL 经空隙送入 B/D/F 列各道" Type="2" ScriptHead=""/>
+  <Command Position="0,90" SequenceTypeId="0" ID="4031" Name="G12 与各道液滴合并" Type="2" ScriptHead=""/>
+ </Flow>
+ <Arrow EndID="4005" StartID="4000"/>
+ <Arrow EndID="4007" StartID="4005"/>
+ <Arrow EndID="4009" StartID="4007"/>
+ <Arrow EndID="4011" StartID="4009"/>
+ <Arrow EndID="4014" StartID="4011"/>
+ <Arrow EndID="4016" StartID="4014"/>
+ <Arrow EndID="4021" StartID="4016"/>
+ <Arrow EndID="4023" StartID="4021"/>
+ <Arrow EndID="4025" StartID="4023"/>
+ <Arrow EndID="4027" StartID="4025"/>
+</Script>

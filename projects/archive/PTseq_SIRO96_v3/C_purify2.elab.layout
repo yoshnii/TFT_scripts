@@ -1,0 +1,41 @@
+<Script Name="C_purify2" Version="v0.0.0.1">
+ <Flow Position="35,14" ID="5000" Name="C01 加 G16 磁珠(0.4×) 1.40µL" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="5001" Name="常驻液滴让开进液端" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="5002" Name="G16 1.40µL 经空隙送入 A/C/E 列各道" Type="2" ScriptHead=""/>
+  <Command Position="0,60" SequenceTypeId="0" ID="5003" Name="G16 1.40µL 经空隙送入 B/D/F 列各道" Type="2" ScriptHead=""/>
+  <Command Position="0,90" SequenceTypeId="0" ID="5004" Name="G16 与各道液滴合并" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,118.406" ID="5005" Name="C02-C03 混匀孵育3min → 移至磁铁 → 磁吸" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="5006" Name="液滴停 TEC 区" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="5007" Name="往复混匀 (结合)" Type="2" ScriptHead=""/>
+  <Command Position="0,60" SequenceTypeId="0" ID="5008" Name="移至磁铁位并拉长" Type="2" ScriptHead=""/>
+  <Command Position="0,90" SequenceTypeId="0" ID="5009" Name="[外部磁控]磁铁升起 捕获 60s 持续通电" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,222.812" ID="5010" Name="C04 液相移离磁珠 → 排废 4.60µL" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="5011" Name="磁珠团按住, 液相从磁珠旁拉出" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="5012" Name="液相 B/D/F 列 → 空隙 → 底边孔大滴" Type="2" ScriptHead=""/>
+  <Command Position="0,60" SequenceTypeId="0" ID="5013" Name="液相 A/C/E 列 → 空隙 → 底边孔抽走" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,327.218" ID="5014" Name="C05-C07 G18 洗脱 1.67µL 重悬 → 成品移出 → 磁珠排废 · 送入洗脱液" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="5015" Name="G18 1.67µL 经空隙送入 A/C/E 列各道" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="5016" Name="G18 1.67µL 经空隙送入 B/D/F 列各道" Type="2" ScriptHead=""/>
+  <Command Position="0,60" SequenceTypeId="0" ID="5017" Name="G18 与各道液滴合并" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,431.624" ID="5018" Name="C05-C07 G18 洗脱 1.67µL 重悬 → 成品移出 → 磁珠排废" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="5019" Name="[外部磁控]磁铁落下 · 重悬往复" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="5020" Name="[外部磁控]磁铁升起 30s 持续通电" Type="2" ScriptHead=""/>
+  <Command Position="0,60" SequenceTypeId="0" ID="5021" Name="产物液滴离开磁珠团" Type="2" ScriptHead=""/>
+  <Command Position="0,90" SequenceTypeId="0" ID="5022" Name="A/C/E 产物移至 TEC 端" Type="2" ScriptHead=""/>
+  <Command Position="0,120" SequenceTypeId="0" ID="5023" Name="[外部磁控]磁铁落下 · 磁珠 B/D/F 列 → 空隙 → 底边孔大滴" Type="2" ScriptHead=""/>
+  <Command Position="0,150" SequenceTypeId="0" ID="5024" Name="[外部磁控]磁铁落下 · 磁珠 A/C/E 列 → 空隙 → 底边孔抽走" Type="2" ScriptHead=""/>
+  <Command Position="0,180" SequenceTypeId="0" ID="5025" Name="B/D/F 产物移至 TEC 端" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,536.03" ID="5026" Name="C08 成品 1.50µL 停于 S 孔下待取 (离片 pooling)" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="5027" Name="成品移至 S 孔下并持续通电" Type="2" ScriptHead=""/>
+ </Flow>
+ <Arrow EndID="5005" StartID="5000"/>
+ <Arrow EndID="5010" StartID="5005"/>
+ <Arrow EndID="5014" StartID="5010"/>
+ <Arrow EndID="5018" StartID="5014"/>
+ <Arrow EndID="5026" StartID="5018"/>
+</Script>

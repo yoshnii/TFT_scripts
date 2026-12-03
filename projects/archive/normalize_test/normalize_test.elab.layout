@@ -1,0 +1,21 @@
+<Script Name="normalize_test" Version="v0.0.0.1">
+ <Flow Position="35,14" ID="1000" Name="T01 洗脱文库 1.50µL/道 常驻 TEC 端" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="1001" Name="起始态" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,118.406" ID="1002" Name="T02 按浓度修体积: 各道切到保留 Vkᵢ, 多余排废" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="1003" Name="等体积切 → 多余出空隙 → 底边孔抽走" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,222.812" ID="1004" Name="T03 文库让到磁铁端 (清出进液端)" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="1005" Name="常驻让位" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,327.218" ID="1006" Name="T04 逐孔加水: 每孔按 Wᵢ 计量 → 走空隙进孔 → 合并到 Vf" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="1007" Name="逐孔计量加水 + 合并" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,431.624" ID="1008" Name="T05 持续通电 8s (归一化完成, 各道 = Vf)" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="1009" Name="保持" Type="2" ScriptHead=""/>
+ </Flow>
+ <Arrow EndID="1002" StartID="1000"/>
+ <Arrow EndID="1004" StartID="1002"/>
+ <Arrow EndID="1006" StartID="1004"/>
+ <Arrow EndID="1008" StartID="1006"/>
+</Script>

@@ -1,0 +1,31 @@
+<Script Name="finger_test" Version="v0.0.0.1">
+ <Flow Position="35,14" ID="1000" Name="T01 上样 5.1µL (S 孔下 17×6 方框通电 60s 等分注)" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="1001" Name="S 孔方框承接" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,118.406" ID="1002" Name="T02 劈成 定量滴 4.0µL(左) + 文库 1.1µL(右端)" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="1003" Name="拉长 → 颈缩 → 断开 → 文库移到右端" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,222.812" ID="1004" Name="T03 定量滴劈成两个 2.0µL 半份 (7×6 + 7×6)" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="1005" Name="拉长 → 颈缩 → 断开" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,327.218" ID="1006" Name="T04 文库压成顶部两行 2×11 (4×6 → 6×4 → 8×3 → 11×2, 右端留 2 格)" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="1007" Name="文库压扁" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,431.624" ID="1008" Name="T05 半份1 (右边那个) 穿过文库 → 排废" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="1009" Name="半份拉成底部两行的 2×21 液指" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="1010" Name="液指沿底部两行向右穿过文库 → 进排废空隙 → 底部转运带 → F1 大滴 → 抽走 (16 道按长度分 2 组错开)" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,536.03" ID="1011" Name="T06 半份2 (左边那个) 穿过文库 → 排废" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="1012" Name="半份拉成底部两行的 2×21 液指" Type="2" ScriptHead=""/>
+  <Command Position="0,30" SequenceTypeId="0" ID="1013" Name="液指沿底部两行向右穿过文库 → 进排废空隙 → 底部转运带 → F1 大滴 → 抽走 (16 道按长度分 2 组错开)" Type="2" ScriptHead=""/>
+ </Flow>
+ <Flow Position="35,640.436" ID="1014" Name="T07 文库复原 4×6 → 回 TEC 端 持续通电 8s" Type="0" Expandgroup="">
+  <Command Position="0,0" SequenceTypeId="0" ID="1015" Name="文库复原" Type="2" ScriptHead=""/>
+ </Flow>
+ <Arrow EndID="1002" StartID="1000"/>
+ <Arrow EndID="1004" StartID="1002"/>
+ <Arrow EndID="1006" StartID="1004"/>
+ <Arrow EndID="1008" StartID="1006"/>
+ <Arrow EndID="1011" StartID="1008"/>
+ <Arrow EndID="1014" StartID="1011"/>
+</Script>
